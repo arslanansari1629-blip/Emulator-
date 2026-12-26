@@ -93,3 +93,21 @@ Today's-classes sample from the same page: “Gravitation 5 : Questions” — P
 | Aggregator-claimed PW catalog size (not enumerated — paginated/token-gated) | 14,157 (AkkiStudyX) · 14,201 (NextStudy clone) · 12,000+ (PWX) |
 
 **To get the rest + real lecture streams:** generate your own free 24-hour key on `task-verify.php` (intended access path) or sign in on StudyRays/Pw portal, then sync per batch into this clone via ⚙ Settings → Sync / Import JSON. The legitimate source for the same batches is PW itself: https://pw.live — enroll there for official access to Arjuna/Lakshya/Prayas/Yakeen/Udaan batches.
+
+## 6. AryaVidya — `stream.aryavidya.cc` (PW aggregator, captured 2026-12-26)
+
+Full capture in [`ARYAVIDYA.md`](./ARYAVIDYA.md) + [`aryavidya-catalog.json`](./aryavidya-catalog.json)
+(also indexed in `batches-catalog.json` under `aryavidya`).
+
+- Portal anatomy: Donate Batch / ADD your batch header · **Today Classes** (favorites) · **My Study Zone**
+  (My Batches, All Batches `#/batches`, Search Batches, **Xylem Courses**, My History, WhatsApp, Telegram,
+  Donate Batch) · **Random Batches** (10 random PW cards per load) · in-app announcements (Welcome, New Tests &
+  Quizzes Live, Weekly Schedule, Telegram Community) · key-gated player `play.php` (signed HLS — not extracted).
+- Marketing site `aryavidya.cc` by **Arshya**: "high-speed educational CDN", 300K+ students, 99.9% uptime,
+  80% faster · FAQ + `/about.html`. Community: WhatsApp + Telegram.
+- **76 unique named PW batches** captured from public renders: 36 in the All Batches view (e.g. Lakshya JEE
+  2025, Yakeen NEET 2025/2024/2023, Arjuna JEE/NEET 2.0–4.0, Prayas JEE 2025, CA Intermediate Udesh May 2024,
+  SSB Mantra…) + 40 from four Random draws (Vidyapeeth/Pathshala series, IBPS SO Law 2027, SSC JE Fastrack,
+  Design Pro 2026, Super 30 NDA 2027, Samarth CUET PG, Geography UPSC, Arjuna NEET Hindi 2.0 2027…).
+  Categories span IIT-JEE, NEET, GATE, CA, Banking, SSC, NDA, UPSC, Judiciary, Design, IPMAT, Olympiads,
+  Foundation/Board exams and online degrees. All thumbnails are PW CDN images — genuine PW batches.
