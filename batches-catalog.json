@@ -1,0 +1,146 @@
+{
+  "capturedAt": "2026-12-26",
+  "source": "streamfiles.eu.org public listings (main gate, portal directory, per-portal course pages). Gated Pw catalog and lecture stream/file URLs behind task-verify.php were NOT extracted.",
+  "gate": {
+    "main": "https://streamfiles.eu.org/index.php",
+    "verify": "https://streamfiles.eu.org/task-verify.php",
+    "tutorialVideo": "https://youtu.be/bCLaPZiYhkc",
+    "batchDeepLinkPattern": "https://streamfiles.eu.org/index.php#batch/<batchId>?type=new&batchName=<url-encoded name>",
+    "exampleBatchUrl": "https://streamfiles.eu.org/index.php#batch/6a2f8700e69e12c314e276b7?type=new&batchName=Udaan%202.0%20UP%20Board%202027%20(English%20Medium)%20Class%2010th"
+  },
+  "portalDirectory": [
+    { "name": "Pw (Beta)", "url": "https://studyrays.cc/", "status": "JS shell; list behind access key" },
+    { "name": "Allen", "url": "https://others.streamfiles.eu.org/allen/", "status": "captured" },
+    { "name": "Unacademy", "url": "https://uc.streamfiles.eu.org/index.php", "status": "fetch failed at capture" },
+    { "name": "Apni Kaksha", "url": "https://others.streamfiles.eu.org/apni-kaksha/index.php", "status": "HTTP 500 at capture" },
+    { "name": "IIT School", "url": "https://others.streamfiles.eu.org/iit/", "status": "captured" },
+    { "name": "Motion Learning", "url": "https://others.streamfiles.eu.org/motion/", "status": "captured (deep)" },
+    { "name": "CareerWill", "url": "https://others.streamfiles.eu.org/cw/", "status": "HTTP 500 at capture" },
+    { "name": "KGS", "url": "https://others.streamfiles.eu.org/kgs/", "status": "HTTP 500 at capture" },
+    { "name": "Next Toppers", "url": "https://others.streamfiles.eu.org/nt/", "status": "HTTP 500 at capture; indexed sample in notes" },
+    { "name": "Vidyakul", "url": "https://others.streamfiles.eu.org/vidyakul/", "status": "HTTP 500 at capture; indexed sample in notes" },
+    { "name": "KD Live", "url": "https://others.streamfiles.eu.org/kdlive/", "status": "HTTP 500 at capture" },
+    { "name": "Education Baba", "url": "https://others.streamfiles.eu.org/educationbaba/", "status": "HTTP 500 at capture" }
+  ],
+  "extraHosts": [
+    { "name": "VidyaKool", "url": "https://vidyakool.streamfiles.eu.org/", "status": "captured (108 cards; lazy-load continues)" },
+    { "name": "CDS Journey", "url": "https://cds.streamfiles.eu.org/", "status": "captured" },
+    { "name": "TestFile (Pi player host)", "url": "https://testfile.eu.org/", "status": "currently serving host default page (IP changed)" },
+    { "name": "StudyRays CDN landing", "url": "https://studyrays.cc/nt", "status": "CDN landing page, no batch list" },
+    { "name": "Telegram", "url": "https://cutt.ly/studyrays", "status": "linked from portal directory" }
+  ],
+  "mainPwBatches": [
+    { "id": "6a2f8700e69e12c314e276b7", "name": "Udaan 2.0 UP Board 2027 (English Medium) Class 10th", "medium": "English Medium", "validity": "6 July 2026 – 1 April 2027" },
+    { "id": "udaan2-hindi", "name": "Udaan 2.0 UP Board 2027 (Hindi Medium) Class 10th", "medium": "Hindi Medium", "validity": "6 July 2026 – 1 April 2027" },
+    { "id": "udaan1-eng", "name": "Udaan UP Board 2027 (English Medium) Class 10th", "medium": "English Medium", "validity": "6 April 2026 – 1 April 2027" },
+    { "id": "udaan1-hin", "name": "Udaan UP Board 2027 (Hindi Medium) Class 10th", "medium": "Hindi Medium", "validity": "6 April 2026 – 1 April 2027" },
+    { "id": "yt-notes-10", "name": "YouTube Notes Class 10 UP Board", "medium": "Bilingual", "validity": "1 August 2026 – 1 April 2027" }
+  ],
+  "cdsJourney": {
+    "portalUrl": "https://cds.streamfiles.eu.org/",
+    "batches": [
+      { "name": "Alpha MATH Batch (CDS-1 2026)", "exam": "CDS", "subjects": 1, "lectures": 96, "label": "FREE" },
+      { "name": "Alpha OTA Batch (CDS-1 2026)", "exam": "CDS", "subjects": 18, "lectures": 255, "label": "FREE" },
+      { "name": "Bravo GAT Batch (NDA-1 2026)", "exam": "NDA", "subjects": 17, "lectures": 239, "label": "FREE" },
+      { "name": "Bravo MATH Batch (NDA-1 2026)", "exam": "NDA", "subjects": 2, "lectures": 119, "label": "FREE" },
+      { "name": "CAPF Paper 1 + Paper 2 Delta Batch (CAPF 2026)", "exam": "CAPF", "subjects": 16, "lectures": 212, "label": "FREE" },
+      { "name": "CAPF Paper 1 + Paper 2 Delta batch (CAPF 2026)", "exam": "CAPF", "subjects": 21, "lectures": 280, "label": "FREE" },
+      { "name": "CAPF Paper 2 Delta batch (CAPF 2026)", "exam": "CAPF", "subjects": 9, "lectures": 103, "label": "FREE" },
+      { "name": "ECHO BATCH (AFCAT 2 2026)", "exam": "AFCAT", "subjects": 9, "lectures": 60, "label": "FREE" },
+      { "name": "FOXTROT BATCH (AFCAT 2 2026)", "exam": "AFCAT", "subjects": 6, "lectures": 30, "label": "FREE" },
+      { "name": "GOLF MATH BATCH (CDS-2 2026)", "exam": "CDS", "subjects": 1, "lectures": 17, "label": "FREE" },
+      { "name": "GOLF OTA BATCH (CDS-2 2026)", "exam": "CDS", "subjects": 8, "lectures": 36, "label": "FREE" },
+      { "name": "HOTEL BATCH (NDA-2 2026)", "exam": "NDA", "subjects": 10, "lectures": 55, "label": "FREE" },
+      { "name": "Xray batch", "exam": "Legacy", "subjects": 1, "lectures": 339, "label": "FREE" },
+      { "name": "yankee batch", "exam": "Legacy", "subjects": 1, "lectures": 66, "label": "FREE" },
+      { "name": "zulu maths", "exam": "Legacy", "subjects": 1, "lectures": 91, "label": "FREE" },
+      { "name": "zulu ota", "exam": "CDS", "subjects": 1, "lectures": 233, "label": "FREE" }
+    ]
+  },
+  "iitSchool": {
+    "portalUrl": "https://others.streamfiles.eu.org/iit/",
+    "batches": [
+      { "name": "Batch 11", "tagline": "Foundation for Excellence" },
+      { "name": "JEE Advance Rankers Batch (JA - 2024)", "tagline": "Advanced Program" },
+      { "name": "Vijay 2.0 PCM (Class 11)", "tagline": "Class 11 Specialized" },
+      { "name": "Star Batch (11th)", "tagline": "Rankers Program" },
+      { "name": "Safalta Batch (11th)", "tagline": "Rankers Program" },
+      { "name": "Dropper Test Series JEE - 2025 (Mains & Adv)", "tagline": "Expert Preparation" },
+      { "name": "Weekly Quiz Contest Class 11th&12th", "tagline": "Test Your Knowledge" },
+      { "name": "Vijeta 4.0 ( Class 12th)", "tagline": "12th Program" },
+      { "name": "JA Rankers Batch ( 2025 )", "tagline": "Rankers Program" },
+      { "name": "Vijeta Silver Batch (PCM)", "tagline": "Class 12th batch" },
+      { "name": "Vishesh 4.0 PCM (Class Dropper)", "tagline": "Dropper Program" },
+      { "name": "Test Series (Class 11)", "tagline": "Comprehensive Assessments" }
+    ]
+  },
+  "motion": {
+    "portalUrl": "https://others.streamfiles.eu.org/motion/",
+    "courses": [
+      { "name": "Aarambh Batch", "courseId": 213, "subjectsHeader": 15, "url": "https://others.streamfiles.eu.org/motion/subjects.php?course_id=213" },
+      { "name": "Lakshya Batch", "courseId": 214, "subjectsHeader": 14, "url": "https://others.streamfiles.eu.org/motion/subjects.php?course_id=214" },
+      { "name": "Jee 12 English", "courseId": 13, "subjectsHeader": 6, "url": "https://others.streamfiles.eu.org/motion/subjects.php?course_id=13" },
+      { "name": "Star Batch Dropper", "courseId": 229, "subjectsHeader": 5, "url": "https://others.streamfiles.eu.org/motion/subjects.php?course_id=229" },
+      { "name": "12th English live", "courseId": 207, "subjectsHeader": 13, "url": "https://others.streamfiles.eu.org/motion/subjects.php?course_id=207" }
+    ],
+    "aarambhCourse213": {
+      "subjects": [
+        { "name": "Physics", "subjectId": 1, "topicsListed": 17, "videosOnSubjectsPage": 45, "topicsUrl": "https://others.streamfiles.eu.org/motion/topics.php?subject_id=1&course_id=213" },
+        { "name": "Chemistry", "subjectId": 2, "topicsListed": 11, "videosOnSubjectsPage": 32, "topicsUrl": "https://others.streamfiles.eu.org/motion/topics.php?subject_id=2&course_id=213" },
+        { "name": "Maths", "subjectId": 3, "topicsListed": 10, "videosOnSubjectsPage": 22, "topicsUrl": "https://others.streamfiles.eu.org/motion/topics.php?subject_id=3&course_id=213" },
+        { "name": "Information", "subjectId": 50, "topicsListed": 12, "videosOnSubjectsPage": 42, "topicsUrl": "https://others.streamfiles.eu.org/motion/topics.php?subject_id=50&course_id=213" }
+      ],
+      "physicsTopics": [
+        { "topicId": 1, "name": "Units & Dimensions and Basic Maths", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=1" },
+        { "topicId": 2, "name": "Vector & Calculus", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=2" },
+        { "topicId": 3, "name": "Kinematics", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=3" },
+        { "topicId": 4, "name": "Constraint Motion NLM Friction", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=4" },
+        { "topicId": 5, "name": "Circular Motion", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=5" },
+        { "topicId": 6, "name": "Work, Power & Energy", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=6" },
+        { "topicId": 7, "name": "Center of Mass", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=7" },
+        { "topicId": 8, "name": "Rotational Motion", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=8" },
+        { "topicId": 9, "name": "Simple Harmonic Motion", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=9" },
+        { "topicId": 10, "name": "Waves", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=10" },
+        { "topicId": 11, "name": "Sound Waves", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=11" },
+        { "topicId": 12, "name": "Heat-1", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=12" },
+        { "topicId": 13, "name": "Heat-2", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=13" },
+        { "topicId": 14, "name": "Thermal Expansion + Elasticity", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=14" },
+        { "topicId": 15, "name": "Fluid", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=15" },
+        { "topicId": 16, "name": "Surface Tension & Viscosity", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=16" },
+        { "topicId": 18, "name": "Geo Optics", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=1&course_id=213&topic_id=18" }
+      ],
+      "chemistryTopics": [
+        { "topicId": 35, "name": "Periodic Table", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=2&course_id=213&topic_id=35" },
+        { "topicId": 40, "name": "Atomic Structure", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=2&course_id=213&topic_id=40" },
+        { "topicId": 41, "name": "Gaseous State", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=2&course_id=213&topic_id=41" },
+        { "topicId": 42, "name": "Chemical Equilibrium", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=2&course_id=213&topic_id=42" },
+        { "topicId": 45, "name": "Stoichiometry (II)/Redox Reactions", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=2&course_id=213&topic_id=45" },
+        { "topicId": 47, "name": "Isomerism", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=2&course_id=213&topic_id=47" },
+        { "topicId": 61, "name": "Nomenclature of Organic Compound (IUPAC)", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=2&course_id=213&topic_id=61" },
+        { "topicId": 64, "name": "Chemical Bonding", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=2&course_id=213&topic_id=64" },
+        { "topicId": 158, "name": "Stoichiometry (I) /Mole", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=2&course_id=213&topic_id=158" },
+        { "topicId": 165, "name": "GOC", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=2&course_id=213&topic_id=165" },
+        { "topicId": 228, "name": "Chemical Kinetics", "contentUrl": "https://others.streamfiles.eu.org/motion/content.php?subject_id=2&course_id=213&topic_id=228" }
+      ]
+    }
+  },
+  "allen": {
+    "portalUrl": "https://others.streamfiles.eu.org/allen/",
+    "programs": [
+      { "name": "NEET Batch", "description": "Comprehensive preparation for medical entrance examinations", "flow": "Subjects -> Subject Topics -> Topic Content" }
+    ]
+  },
+  "vidyakool": {
+    "portalUrl": "https://vidyakool.streamfiles.eu.org/",
+    "cardsCaptured": 108,
+    "note": "Portal lazy-loads more cards beyond the 108 captured. Tuple format: [name, subjects, lectures, medium]; lectures=0 means the card rendered 'Total Classes: 0'. Full table in BATCHES.md.",
+    "batches": [
+      ["कक्षा 10वीं विजय Reloaded बैच 2026",10,153,"Hindi"],["कक्षा 10वीं Master Batch 2026",10,242,"Hindi"],["कक्षा 10वीं विजय बैच 2026",12,919,"Hindi"],["कक्षा 10वीं लक्ष्य बैच 2026",10,60,"Hindi"],["Vijay Batch 2027",26,404,"Hindi"],["Vijay Batch 2027",10,8,"Hindi"],["Spoken English Special - Recorded Course",4,53,"Hindi"],["कक्षा 12वीं हिंदी साहित्य : हुंकार Batch 2023-24",1,35,"Hindi"],["कक्षा 12वीं आर्गेनिक केमिस्ट्री : हुंकार Batch 2023-24",1,66,"Hindi"],["कक्षा 12वीं भौतिक विज्ञान - विद्याकुल लैब्स",1,19,"Hindi"],["कक्षा 12वीं रसायन विज्ञान - विद्याकुल लैब्स",1,18,"Hindi"],["कक्षा 12वीं जीव विज्ञान - विद्याकुल लैब्स",1,18,"Hindi"],["Hunkaar Reloaded Batch 2026",12,649,"Hinglish"],["कक्षा 12वीं Super 100 Batch 2026",12,85,"Hindi"],["कक्षा 12वीं Agni Batch 2026",12,278,"Hindi"],["कक्षा 12वीं Sankalp Batch 2025 - 26",12,910,"Hindi"],["Hunkaar Batch 2026",18,1178,"Hindi"],["कक्षा 12वीं Master Batch 2026",12,298,"Hindi"],["संघर्ष Batch 2026",16,359,"Hindi"],["Hunkaar Batch 2027",18,943,"Hindi"],["Hunkaar Batch 2027",12,10,"Hindi"],["Hunkaar Reloaded Batch 2026",12,217,"Hinglish"],["Cuet Science & Arts General Knowledge & Current Affairs : Sambhav Science Batch 2026",1,14,"Hinglish"],["Cuet Arts Geography : Sambhav Arts Batch 2026",1,15,"Hindi"],["Cuet Science & Arts General Knowledge & Current Affairs : Sambhav Science Batch 2026",1,32,"Hinglish"],["Cuet General Science : Sambhav Science Batch 2026",1,5,"Hinglish"],["Cuet Science Math : Sambhav Science Batch 2026",1,42,"Hinglish"],["Cuet Arts Geography : Sambhav Arts Batch 2026",1,40,"Hindi"],["Cuet Science & Arts English : Sambhav Science Batch 2026",1,53,"Hindi"],["Cuet Arts History : Sambhav Arts Batch 2026",1,44,"Hindi"],["Cuet Science & Arts Reasoning And Ability : Nirnay Practice Series Batch 2025",1,5,"Hinglish"],["Cuet Arts Economics : Nirnay Practice Series Batch 2025",1,5,"Hinglish"],["Hunkaar Arts Reloaded Batch 2026",14,729,"Hindi"],["कक्षा 10वीं प्रहार बैच 2022-23",8,81,"Hindi"],["कक्षा 12वीं हिंदी 2025-26",1,109,"Hindi"],["कक्षा 12वीं हिंदी : हुंकार Batch 2026",1,192,"Hindi"],["कक्षा 12वीं हिंदी : संघर्ष Batch 2026",1,8,"Hindi"],["कक्षा 12वीं हिंदी : हुंकार Batch 2027",1,1,"Hindi"],["कक्षा 11वीं हिंदी : हुंकार Batch 2026",1,156,"Hindi"],["कक्षा 11वीं हिंदी : Neev Batch 2026",1,4,"Hindi"],["कक्षा 12वीं हिंदी : अग्नि Batch 2026",1,30,"Hindi"],["कक्षा 12वीं हिंदी : Master Batch 2026",1,58,"Hindi"],["कक्षा 11वीं हिंदी : हुंकार Reloaded Batch 2026",1,35,"Hindi"],["कक्षा 12वीं हिंदी : हुंकार Reloaded Batch 2026",1,37,"Hindi"],["कक्षा 12वीं हिंदी : Super 100 Batch 2026",1,8,"Hindi"],["Mix Demo Testing",6,20,"Hindi"],["Diwali Testing Class",0,0,"Hindi"],["Class 11th Youtube Course",1,8,"Hinglish"],["Class 8 Science Full Course",1,14,"Hindi"],["Class 9th Hunkaar English Medium",4,288,"Hinglish"],["Class 10th Hunkaar English Medium",4,347,"Hinglish"],["Class 12th Chemistry Practical Labs",1,6,"Hindi"],["Class 12th Vijay Batch 2026",18,961,"Hinglish"],["Class 12th Vijay Early Access Batch 2025-26",12,683,"Hindi"],["Class 10th Vijay Batch 2024-25",0,0,"Hindi"],["Class 12th Vijay Batch 2024-25",0,0,"Hinglish"],["Class 10th Vijay Batch 2025 Relaunched",10,96,"Hindi"],["Class 12th Vijay Batch 2025 Relaunched",12,132,"Hinglish"],["Class 12th Vijay Batch 2023-2024 ( English Medium )",12,522,"Hinglish"],["Class 12th Math : Vijay Batch 2027",1,42,"Hinglish"],["Class 12th Biology : Vijay Batch 2027",1,55,"Hinglish"],["Class 12th Physics : Vijay Batch 2027",1,51,"Hinglish"],["Cuet Arts Geography : Nirnay Practice Series Batch 2025",1,5,"Hinglish"],["Cuet Arts Political Science : Nirnay Practice Series Batch 2025",1,5,"Hinglish"],["Cuet Arts History : Nirnay Practice Series Batch 2025",1,5,"Hinglish"],["Cuet Science & Arts General Knowledge & Current Affairs : Nirnay Practice Series Batch 2025",1,5,"Hinglish"],["Cuet Science & Arts English : Nirnay Practice Series Batch 2025",1,5,"Hinglish"],["Cuet Science & Arts Hindi : Nirnay Practice Series Batch 2025",1,5,"Hinglish"],["Cuet Science Biology : Nirnay Practice Series Batch 2025",1,5,"Hinglish"],["Cuet Science Mathematics : Nirnay Practice Series Batch 2025",1,5,"Hinglish"],["Cuet Science Chemistry : Nirnay Practice Series Batch 2025",1,5,"Hinglish"],["Cuet Science Physics : Nirnay Practice Series Batch 2025",1,5,"Hinglish"],["Cuet Science Physics : Sambhav Science Batch 2025",0,0,"Hinglish"],["Physics : Selection Batch 2025",1,16,"Hindi"],["Physics : Selection Batch",1,21,"Hindi"],["Physics : Neet Target 2025",0,0,"Hindi"],["Physics : Target 2025",0,0,"Hindi"],["Physics : Neet Fighter Batch 2024",1,31,"Hindi"],["Physics : Fighter Batch 2024",1,69,"Hindi"],["Class 12th Physics Board Warriors 2022 - 2023",1,25,"Hinglish"],["Class 12th Physics Masterclasses 2021-22",1,135,"Hinglish"],["Class 11th Physics : Neev Batch 2026",1,16,"Hinglish"],["Class 12th Physics : Super 100 Batch 2026",1,7,"Hinglish"],["Class 12th Physics : Lakshya Batch 2026",1,13,"Hinglish"],["Class 12th Physics : Sangharsh Batch 2026",1,21,"Hinglish"],["Defence Nda Physics : Nda-1 Officer Batch 2026",1,7,"Hinglish"],["Chemistry : Operation S-14 Batch 2025",0,0,"Hinglish"],["Defence Nda Chemistry : Nda-2 Officer Batch 2025",1,2,"Hinglish"],["Chemistry : Selection Batch 2025",1,25,"Hindi"],["Chemistry : Selection Batch",1,22,"Hindi"],["Chemistry : Neet Target 2025",0,0,"Hindi"],["Chemistry : Target 2025",0,0,"Hindi"],["Chemistry : Neet Fighter Batch 2024",1,104,"Hindi"],["Chemistry : Fighter Batch 2024",1,62,"Hindi"],["Class 12th Chemistry : Board Warriors 2022 - 2023",1,48,"Hinglish"],["Class 12th Chemistry Masterclasses 2021-22",1,113,"Hinglish"],["Class 11th Chemistry - Hindi Medium",1,1,"Hindi"],["Class 12th Chemistry - Hindi Medium",1,22,"Hindi"],["Class 11th Chemistry : Neev Batch 2026",1,5,"Hinglish"],["Class 12th Chemistry : Super 100 Batch 2026",1,6,"Hinglish"],["Class 12th Chemistry : Lakshya Batch 2026",1,2,"Hinglish"],["Class 12th Chemistry : Sangharsh Batch 2026",1,14,"Hinglish"],["Defence Nda Chemistry : Nda-1 Officer Batch 2026",1,7,"Hinglish"],["Class 12th Chemistry : Vijay Batch 2027",0,0,"Hinglish"],["Class 12th Chemistry : Hunkaar Batch 2027",1,81,"Hinglish"],["Class 12th Chemistry : Master Batch 2026",1,38,"Hinglish"],["Biology : Selection Batch 2025",1,24,"Hindi"],["Biology : Neet Target 2025",0,0,"Hindi"]
+    ]
+  },
+  "indexedSamples": {
+    "vidyakulOthers": "Portal returned HTTP 500 at capture. Search-indexed course cards include: Class 11 - 1063 lectures, 7 teachers, 7 subjects, 138 chapters (Saddam Sir, Gyanendra Sir, Ashmit Sir +4); Class 12 - 1510 lectures, 8 teachers, 7 subjects, 142 chapters; plus many Class 12/Unknown cards (17-1209 lectures).",
+    "nextToppersClass9": "subjects.php?class=9 indexed: Today Schedule 'No Live Schedule Found'; Math - Shobhit Nirwan, Social Science - Digraj Singh Rajput, Hindi - Lali Verma, Information Technology - Barkha Gupta."
+  },
+  "totals": { "namedBatchesCaptured": 147, "breakdown": { "mainPwKnown": 5, "cdsJourney": 16, "iitSchool": 12, "motionCourses": 5, "allenPrograms": 1, "vidyakoolCards": 108 } }
+}

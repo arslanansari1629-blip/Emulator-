@@ -2,6 +2,8 @@
 
 **🔴 Live site: https://pwarvibe.vercel.app** (Vercel project `pwarvibe`, production deployment `dpl_C7WxyKownnEvnVsSfidX8jQrXV5B`)
 
+**📚 Full network catalog:** [`BATCHES.md`](BATCHES.md) + [`batches-catalog.json`](batches-catalog.json) — every publicly listed batch, portal URL and public content/topic link captured from streamfiles.eu.org and its sister portals (Pw gate, CDS Journey, IIT School, Motion, Allen, VidyaKool, …): **147 named batches**. Note: the main Pw list and lecture stream URLs sit behind the site's 24-hour access key (`task-verify.php`), so gated streams were not extracted — load them via the site's ⚙ Settings → Sync (with your own key) or Import JSON.
+
 A full clone of the **streamfiles.eu.org / StudyRays** batch-viewer site, rebuilt
 in this repository for the batch you linked:
 
