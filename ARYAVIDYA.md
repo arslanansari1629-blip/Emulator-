@@ -171,3 +171,6 @@ Notes:
 - Third-party evidence of the mechanism (public): `play.php` resolves to signed, expiring, DRM-flagged HLS
   URLs (see repo notes on aggregator player pages); stream proxying/bypass tooling exists elsewhere but is
   **not** reproduced here.
+- **Full URL inventory** (robots.txt verbatim ×2, sitemap, `play.php`, `/downloader.js/`, `#/xylem` 36 Malayalam
+  batches, `#/history`, SPA 404): see [`ARYAVIDYA-URLS.md`](./ARYAVIDYA-URLS.md). AryaVidya capture total is now
+  **112 unique named batches** (76 above + 36 Xylem).

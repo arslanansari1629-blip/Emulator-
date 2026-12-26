@@ -5,104 +5,1028 @@
     "portal": "https://stream.aryavidya.cc/",
     "title": "AryaVidya",
     "org": "PW aggregator portal (all batches are Physics Wallah batches; thumbnails from PW CDN static.pw.live / d2bps9p1kiy4ka.cloudfront.net org 5eb393ee95fab7468a79d189)",
-    "header": ["Donate Batch", "ADD your batch"],
-    "sections": ["Today Classes (favorites-driven)", "My Study Zone", "Random Batches (10 random per load)"],
-    "myStudyZoneMenu": ["My Batches", "All Batches (#/batches)", "Search Batches", "Xylem Courses", "My History", "WhatsApp", "Telegram", "Donate Batch"],
+    "header": [
+      "Donate Batch",
+      "ADD your batch"
+    ],
+    "sections": [
+      "Today Classes (favorites-driven)",
+      "My Study Zone",
+      "Random Batches (10 random per load)"
+    ],
+    "myStudyZoneMenu": [
+      "My Batches",
+      "All Batches (#/batches)",
+      "Search Batches",
+      "Xylem Courses",
+      "My History",
+      "WhatsApp",
+      "Telegram",
+      "Donate Batch"
+    ],
     "player": "play.php — signed, expiring HLS (DRM-flagged per public third-party resolvers); behind access-key verification task ('reset your key... complete the verification task again')",
     "announcements": [
-      {"title": "Welcome to AryaVidya! 🎓", "body": "Explore all batch repositories, live test series, DPP quizzes, and study resources.", "tag": "announcement"},
-      {"title": "New Tests & Quizzes Live 📝", "body": "Attempt daily practice tests and chapter quizzes on the Test Portal.", "tag": "test"},
-      {"title": "Weekly Schedule Updated 📅", "body": "Check the timetable for scheduled classes, revisions, and upcoming doubts sessions.", "tag": "class"},
-      {"title": "Join our Telegram Community ✈️", "body": "Connect with fellow students for doubts, study material, and instant updates.", "tag": "announcement"}
+      {
+        "title": "Welcome to AryaVidya! 🎓",
+        "body": "Explore all batch repositories, live test series, DPP quizzes, and study resources.",
+        "tag": "announcement"
+      },
+      {
+        "title": "New Tests & Quizzes Live 📝",
+        "body": "Attempt daily practice tests and chapter quizzes on the Test Portal.",
+        "tag": "test"
+      },
+      {
+        "title": "Weekly Schedule Updated 📅",
+        "body": "Check the timetable for scheduled classes, revisions, and upcoming doubts sessions.",
+        "tag": "class"
+      },
+      {
+        "title": "Join our Telegram Community ✈️",
+        "body": "Connect with fellow students for doubts, study material, and instant updates.",
+        "tag": "announcement"
+      }
     ],
     "marketingSite": {
       "url": "https://aryavidya.cc/",
       "title": "AryaVidya - Premium Educational Content Delivery Network",
       "founder": "Arshya (full-stack developer)",
       "aboutPage": "https://aryavidya.cc/about.html",
-      "stats": {"studentsSupported": "300K+", "uptime": "99.9%", "fasterLoading": "80%", "access": "24/7"},
-      "sections": ["Why Choose AryaVidya (fast delivery, comprehensive materials, distraction-free, device support, regular updates, high uptime)", "Key Benefits", "How AryaVidya Works (Open Now → Browse Materials → Start Learning)", "FAQ", "About the Developer"],
-      "channels": ["WhatsApp", "Telegram"]
+      "stats": {
+        "studentsSupported": "300K+",
+        "uptime": "99.9%",
+        "fasterLoading": "80%",
+        "access": "24/7"
+      },
+      "sections": [
+        "Why Choose AryaVidya (fast delivery, comprehensive materials, distraction-free, device support, regular updates, high uptime)",
+        "Key Benefits",
+        "How AryaVidya Works (Open Now → Browse Materials → Start Learning)",
+        "FAQ",
+        "About the Developer"
+      ],
+      "channels": [
+        "WhatsApp",
+        "Telegram"
+      ]
     }
   },
-  "counts": {"allBatchesView": 36, "randomSamples": 40, "uniqueNamedBatches": 76},
-  "categoriesSeen": ["IIT-JEE", "NEET", "FOUNDATION", "PRE_FOUNDATION", "BOARD_EXAM", "SCHOOL_PREPARATION", "OLYMPIAD", "GATE", "CA", "CA_OFFLINE", "Banking", "SSC OFFLINE", "AE/JE", "NDA", "UP Exams", "Judiciary", "Design", "UPSC", "IPMAT", "CUET PG", "CUET_PG", "ONLINE_DEGREES"],
+  "counts": {
+    "allBatchesView": 36,
+    "randomSamples": 40,
+    "xylem": 36,
+    "uniqueNamedBatches": 112
+  },
+  "categoriesSeen": [
+    "IIT-JEE",
+    "NEET",
+    "FOUNDATION",
+    "PRE_FOUNDATION",
+    "BOARD_EXAM",
+    "SCHOOL_PREPARATION",
+    "OLYMPIAD",
+    "GATE",
+    "CA",
+    "CA_OFFLINE",
+    "Banking",
+    "SSC OFFLINE",
+    "AE/JE",
+    "NDA",
+    "UP Exams",
+    "Judiciary",
+    "Design",
+    "UPSC",
+    "IPMAT",
+    "CUET PG",
+    "CUET_PG",
+    "ONLINE_DEGREES"
+  ],
   "batches": [
-    {"name": "Lakshya JEE 2025", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "For JEE 2025 Aspirants", "price": "₹5,300", "seenOn": "all-batches"},
-    {"name": "Yakeen Hindi 2023", "medium": "Hindi", "category": "NEET", "subtitle": "For Dropper NEET 2023", "price": "₹3,000", "seenOn": "all-batches"},
-    {"name": "NSEC", "medium": "Hinglish", "category": "OLYMPIAD", "subtitle": "Targeted For Class 10th - 12th Students", "price": "Free", "seenOn": "all-batches"},
-    {"name": "Class 11th JEE One shot (ARJUNA JEE YT)", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "Arjuna JEE YT", "price": "Free", "seenOn": "all-batches"},
-    {"name": "IOQM Booster Batch 2024", "medium": "Hinglish", "category": "OLYMPIAD", "subtitle": "For IOQM 2024 Aspirants", "price": "₹999", "seenOn": "all-batches"},
-    {"name": "Arjuna JEE 2.0 2024", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "FOR JEE 2025", "price": "₹4,800", "seenOn": "all-batches"},
-    {"name": "Prayas JEE 2025", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "For JEE 2025", "price": "₹5,300", "seenOn": "all-batches"},
-    {"name": "11th to 12th Bridge Course (Science)", "medium": "Hinglish", "category": "SCHOOL_PREPARATION", "subtitle": "Class 12th Science Students", "price": "Free", "seenOn": "all-batches"},
-    {"name": "Yakeen 2023", "medium": "Hinglish", "category": "NEET", "subtitle": "For Dropper NEET 2023", "price": "₹3,300", "seenOn": "all-batches"},
-    {"name": "Class 11th NEET One shot (ARJUNA NEET YT)", "medium": "Hinglish", "category": "NEET", "subtitle": "ARJUNA NEET YT", "price": "Free", "seenOn": "all-batches"},
-    {"name": "Eklavya Maharashtra 2.0", "medium": "Bilingual", "category": "FOUNDATION", "subtitle": "Targeted batch for class 12 Maharashtra board students", "price": "Free", "seenOn": "all-batches"},
-    {"name": "NEET Maharevision", "medium": "Hinglish", "category": "NEET", "subtitle": "For NEET 2023", "price": "Free", "seenOn": "all-batches"},
-    {"name": "Arjuna JEE 3.0 2023", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "For 11th student IIT JEE Mains and Advance 2024.", "price": "₹4,000", "seenOn": "all-batches"},
-    {"name": "CA Intermediate Udesh Regular Group 1 May 2024", "medium": "Hinglish", "category": "CA", "subtitle": "CA Intermediate Udesh Regular Group 1", "price": "₹15,000", "seenOn": "all-batches"},
-    {"name": "Arjuna JEE 2.0 2023", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "For 11th student IIT JEE Mains and Advance 2024.", "price": "₹4,000", "seenOn": "all-batches"},
-    {"name": "Prayas 2023", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "Dropper IIT JEE Mains and Advance 2023.", "price": "₹5,000", "seenOn": "all-batches"},
-    {"name": "Yakeen NEET 2.0 2025", "medium": "Hinglish", "category": "NEET", "subtitle": "Targeted Batch for NEET 2025 Aspirants", "price": "₹5,300", "seenOn": "all-batches"},
-    {"name": "Yakeen NEET 2025", "medium": "Hinglish", "category": "NEET", "subtitle": "For NEET 2025", "price": "₹5,300", "seenOn": "all-batches"},
-    {"name": "Yakeen NEET 3.0 2025", "medium": "Hinglish", "category": "NEET", "subtitle": "For NEET 2025", "price": "₹4,900", "seenOn": "all-batches"},
-    {"name": "Vidyapeeth 12-AN222EA 2024", "medium": "Hinglish", "category": "NEET", "subtitle": "Target for NEET 2025", "price": "Free", "seenOn": "all-batches"},
-    {"name": "Champs 2024", "medium": "Hinglish", "category": "PRE_FOUNDATION", "subtitle": "For Class 6th students", "price": "₹2,000", "seenOn": "all-batches"},
-    {"name": "Vidyapeeth - Class 10th 2024 (12-UFA51EA)", "medium": "Hinglish", "category": "BOARD_EXAM", "subtitle": "For Class 10th", "price": "Free", "seenOn": "all-batches"},
-    {"name": "NEET Ultimate Crash Course 2.0 2024", "medium": "Hinglish", "category": "NEET", "subtitle": "Targeted batch for NEET 2024 Students", "price": "₹3,000", "seenOn": "all-batches"},
-    {"name": "Lakshya JEE 2.0 2025", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "For JEE 2025 Aspirants", "price": "₹4,999", "seenOn": "all-batches"},
-    {"name": "Yakeen NEET 2024", "medium": "Hinglish", "category": "NEET", "subtitle": "FOR NEET 2024", "price": "₹4,800", "seenOn": "all-batches"},
-    {"name": "Junoon 2024", "medium": "Hinglish", "category": "PRE_FOUNDATION", "subtitle": "For Class 7th Students", "price": "₹2,000", "seenOn": "all-batches"},
-    {"name": "IPMAT ACE", "medium": "Hinglish", "category": "IPMAT", "subtitle": "Free Batch for IPMAT 2025 aspirants", "price": "Free", "seenOn": "all-batches"},
-    {"name": "Lakshya NEET YT", "medium": "Hinglish", "category": "NEET", "subtitle": "Class 12th Batch for NEET Aspirants", "price": "Free", "seenOn": "all-batches"},
-    {"name": "Yakeen NEET Hindi 3.0 2024", "medium": "Hindi", "category": "NEET", "subtitle": "For NEET Aspirants", "price": "₹3,500", "seenOn": "all-batches"},
-    {"name": "Arjuna NEET 3.0 2023", "medium": "Hinglish", "category": "NEET", "subtitle": "For 11th NEET 2024", "price": "₹4,000", "seenOn": "all-batches"},
-    {"name": "JEE Advanced Q&A (JEE Challengers by PW)", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "Targeted For JEE Advanced 2024", "price": "Free", "seenOn": "all-batches"},
-    {"name": "NCERT Line by Line (YAKEEN YT)", "medium": "Hinglish", "category": "NEET", "subtitle": "Yakeen YT", "price": "Free", "seenOn": "all-batches"},
-    {"name": "Arjuna NEET 4.0 2024", "medium": "Hinglish", "category": "NEET", "subtitle": "For NEET Aspirants", "price": "₹4,200", "seenOn": "all-batches"},
-    {"name": "Arjuna NEET Fastrack 2024", "medium": "Hinglish", "category": "NEET", "subtitle": "For Neet 2025", "price": "₹3,600", "seenOn": "all-batches"},
-    {"name": "Vidyapeeth 38-LN201EA", "medium": "Hinglish", "category": "NEET", "subtitle": "", "price": "Free", "seenOn": "all-batches"},
-    {"name": "SSB Mantra", "medium": "Hinglish", "category": "NDA", "subtitle": "For Targeting SSB Interviews", "price": "₹2,499", "seenOn": "all-batches"},
-    {"name": "Vidyapeeth 20-AN121EA", "medium": "English", "category": "NEET", "subtitle": "", "price": "Free", "seenOn": "random-A"},
-    {"name": "IBPS SO LAW OFFICER FOUNDATION BATCH 2027", "medium": "Hinglish", "category": "Judiciary", "subtitle": "Integrated Prelims, Mains and Interview Batch", "price": "₹6,999", "seenOn": "random-A"},
-    {"name": "SSC JE 2026 Fastrack (Paper 1+2) Batch - Civil", "medium": "Hinglish", "category": "AE/JE", "subtitle": "Targeted Batch for SSC JE Aspirants", "price": "₹1,699", "seenOn": "random-A"},
-    {"name": "PW-SAT-Online 16-May 11th JEE", "medium": "English", "category": "IIT-JEE", "subtitle": "For Class 11th", "price": "Free", "seenOn": "random-A"},
-    {"name": "Arjuna NEET Hindi 2.0 2027", "medium": "Hindi", "category": "NEET", "subtitle": "for neet aspirants only", "price": "₹5,200", "seenOn": "random-A"},
-    {"name": "Vidyapeeth 16-LJ101EA 2025", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "Target for JEE Mains/ Advance 2026", "price": "Free", "seenOn": "random-A"},
-    {"name": "Pathshala P73-NF22EA 2026", "medium": "Hinglish", "category": "FOUNDATION", "subtitle": "Class 9th", "price": "Free", "seenOn": "random-A"},
-    {"name": "M.Com Degree Program", "medium": "English", "category": "ONLINE_DEGREES", "subtitle": "Only counselling is free for this batch", "price": "Free", "seenOn": "random-A"},
-    {"name": "UP Police SI 2 Star Daroga 2.0 Live Batch 2025", "medium": "Hinglish", "category": "UP Exams", "subtitle": "UP Police SI 2 Star Daroga", "price": "Free", "seenOn": "random-A"},
-    {"name": "Samarth 3.0 2026: Computer Science", "medium": "Hinglish", "category": "CUET_PG", "subtitle": "Targeted Batch for CUET PG 2026", "price": "₹6,000", "seenOn": "random-A"},
-    {"name": "Vidyapeeth 18-UP101EA 2024", "medium": "Hinglish", "category": "PRE_FOUNDATION", "subtitle": "Class 8th", "price": "Free", "seenOn": "random-B"},
-    {"name": "Yogya - Banking Exam Support Program", "medium": "Hinglish", "category": "Banking", "subtitle": "", "price": "Free", "seenOn": "random-B"},
-    {"name": "Vidyapeeth 23-AJ301EA 2026", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "Target for JEE Mains/ Advance 2028", "price": "Free", "seenOn": "random-B"},
-    {"name": "Vidyapeeth 64-PJ201MM 2026", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "MIP Doubt + Test", "price": "Free", "seenOn": "random-B"},
-    {"name": "PRYSSFG0745031126H12", "medium": "Hinglish", "category": "SSC OFFLINE", "subtitle": "Targeted Batch for SSC Aspirants", "price": "Free", "seenOn": "random-B"},
-    {"name": "Vidyapeeth 12-UF153EA 2025", "medium": "Hinglish", "category": "FOUNDATION", "subtitle": "Class 10th", "price": "Free", "seenOn": "random-B"},
-    {"name": "Vidyapeeth 13-LJ101MA 2025", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "", "price": "Free", "seenOn": "random-B"},
-    {"name": "GATE 2023- Instrumentation Engineering", "medium": "Hinglish", "category": "GATE", "subtitle": "Targeted Batch for GATE Aspirants", "price": "Free", "seenOn": "random-B"},
-    {"name": "Vidyapeeth 49-AN101EA 2026", "medium": "Hinglish", "category": "NEET", "subtitle": "Target for NEET 2028", "price": "Free", "seenOn": "random-B"},
-    {"name": "Vidyapeeth 20-YN601EH 2025", "medium": "Hindi", "category": "NEET", "subtitle": "Target for NEET 2026", "price": "Free", "seenOn": "random-B"},
-    {"name": "Arjuna 2.0 HS Bangla (Sem 2) 2026", "medium": "Bangla", "category": "SCHOOL_PREPARATION", "subtitle": "Targeted batch for Bangla 11th boards", "price": "Free", "seenOn": "random-C"},
-    {"name": "LAXMI NAGAR-CA INTER BRIDGE BATCH SEP 2026", "medium": "Hinglish", "category": "CA_OFFLINE", "subtitle": "Targeted Batch for CA Intermediate Aspirants", "price": "Free", "seenOn": "random-C"},
-    {"name": "Vidyapeeth 11-LJE05MA 2024", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "Target for JEE Mains/ Advance 2025", "price": "Free", "seenOn": "random-C"},
-    {"name": "Vidyapeeth 88-YN401MA 2026", "medium": "Hinglish", "category": "NEET", "subtitle": "Target for NEET 2027", "price": "Free", "seenOn": "random-C"},
-    {"name": "SBI PO 2023", "medium": "Hinglish", "category": "Banking", "subtitle": "BANKING ASPIRANTS", "price": "Free", "seenOn": "random-C"},
-    {"name": "Vidyapeeth 41-AJ202MA 2025", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "Target for JEE Mains/ Advance 2027", "price": "Free", "seenOn": "random-C"},
-    {"name": "Vidyapeeth 27-AJ222MA 2025", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "Target for JEE Mains/ Advance 2027", "price": "Free", "seenOn": "random-C"},
-    {"name": "PW-SAT-Online 6th-June 12th JEE", "medium": "English", "category": "IIT-JEE", "subtitle": "For Class 12th", "price": "Free", "seenOn": "random-C"},
-    {"name": "Design Pro 2026 Batch", "medium": "Hinglish", "category": "DESIGN", "subtitle": "Targeted Batch for NIFT, NID, UCEED & other Design Exams", "price": "₹25,000", "seenOn": "random-C"},
-    {"name": "Vidyapeeth 47-AN531MA 2025", "medium": "Hinglish", "category": "NEET", "subtitle": "Target for NEET 2027", "price": "Free", "seenOn": "random-C"},
-    {"name": "Vidyapeeth 32-AJ302MA 2024", "medium": "Bilingual", "category": "IIT-JEE", "subtitle": "", "price": "Free", "seenOn": "random-D"},
-    {"name": "Vidyapeeth 26-YN201MR 2024", "medium": "Bilingual", "category": "NEET", "subtitle": "Target for NEET 2025", "price": "Free", "seenOn": "random-D"},
-    {"name": "Vidyapeeth 17-YN221MM 2026", "medium": "Hinglish", "category": "NEET", "subtitle": "MIP Doubt + Test", "price": "Free", "seenOn": "random-D"},
-    {"name": "Pathshala P63-NF11EA 2026", "medium": "Hinglish", "category": "FOUNDATION", "subtitle": "CLASS 9", "price": "Free", "seenOn": "random-D"},
-    {"name": "Vidyapeeth 44-NF101EA", "medium": "Hinglish", "category": "BOARD EXAM", "subtitle": "FOR 9TH CLASS", "price": "Free", "seenOn": "random-D"},
-    {"name": "Super 30 NDA (I) Offline 2027", "medium": "Hinglish", "category": "NDA", "subtitle": "", "price": "₹10,000", "seenOn": "random-D"},
-    {"name": "Samarth 2.0 2026: General MBA", "medium": "Hinglish", "category": "CUET PG", "subtitle": "Targeted Batch for CUET PG 2026", "price": "₹6,000", "seenOn": "random-D"},
-    {"name": "Pathshala AN21PM 2026", "medium": "Hinglish", "category": "NEET", "subtitle": "11th NEET", "price": "Free", "seenOn": "random-D"},
-    {"name": "Geography 2026 Optional Test Series (Hinglish)", "medium": "Hinglish", "category": "UPSC", "subtitle": "Optional Select 360", "price": "₹3,000", "seenOn": "random-D"},
-    {"name": "Vidyapeeth 20-AJ121MA", "medium": "Hinglish", "category": "IIT-JEE", "subtitle": "Target for JEE 2025", "price": "Free", "seenOn": "random-D"}
-  ]
+    {
+      "name": "Lakshya JEE 2025",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "For JEE 2025 Aspirants",
+      "price": "₹5,300",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Yakeen Hindi 2023",
+      "medium": "Hindi",
+      "category": "NEET",
+      "subtitle": "For Dropper NEET 2023",
+      "price": "₹3,000",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "NSEC",
+      "medium": "Hinglish",
+      "category": "OLYMPIAD",
+      "subtitle": "Targeted For Class 10th - 12th Students",
+      "price": "Free",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Class 11th JEE One shot (ARJUNA JEE YT)",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "Arjuna JEE YT",
+      "price": "Free",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "IOQM Booster Batch 2024",
+      "medium": "Hinglish",
+      "category": "OLYMPIAD",
+      "subtitle": "For IOQM 2024 Aspirants",
+      "price": "₹999",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Arjuna JEE 2.0 2024",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "FOR JEE 2025",
+      "price": "₹4,800",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Prayas JEE 2025",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "For JEE 2025",
+      "price": "₹5,300",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "11th to 12th Bridge Course (Science)",
+      "medium": "Hinglish",
+      "category": "SCHOOL_PREPARATION",
+      "subtitle": "Class 12th Science Students",
+      "price": "Free",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Yakeen 2023",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "For Dropper NEET 2023",
+      "price": "₹3,300",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Class 11th NEET One shot (ARJUNA NEET YT)",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "ARJUNA NEET YT",
+      "price": "Free",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Eklavya Maharashtra 2.0",
+      "medium": "Bilingual",
+      "category": "FOUNDATION",
+      "subtitle": "Targeted batch for class 12 Maharashtra board students",
+      "price": "Free",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "NEET Maharevision",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "For NEET 2023",
+      "price": "Free",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Arjuna JEE 3.0 2023",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "For 11th student IIT JEE Mains and Advance 2024.",
+      "price": "₹4,000",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "CA Intermediate Udesh Regular Group 1 May 2024",
+      "medium": "Hinglish",
+      "category": "CA",
+      "subtitle": "CA Intermediate Udesh Regular Group 1",
+      "price": "₹15,000",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Arjuna JEE 2.0 2023",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "For 11th student IIT JEE Mains and Advance 2024.",
+      "price": "₹4,000",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Prayas 2023",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "Dropper IIT JEE Mains and Advance 2023.",
+      "price": "₹5,000",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Yakeen NEET 2.0 2025",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "Targeted Batch for NEET 2025 Aspirants",
+      "price": "₹5,300",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Yakeen NEET 2025",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "For NEET 2025",
+      "price": "₹5,300",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Yakeen NEET 3.0 2025",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "For NEET 2025",
+      "price": "₹4,900",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Vidyapeeth 12-AN222EA 2024",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "Target for NEET 2025",
+      "price": "Free",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Champs 2024",
+      "medium": "Hinglish",
+      "category": "PRE_FOUNDATION",
+      "subtitle": "For Class 6th students",
+      "price": "₹2,000",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Vidyapeeth - Class 10th 2024 (12-UFA51EA)",
+      "medium": "Hinglish",
+      "category": "BOARD_EXAM",
+      "subtitle": "For Class 10th",
+      "price": "Free",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "NEET Ultimate Crash Course 2.0 2024",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "Targeted batch for NEET 2024 Students",
+      "price": "₹3,000",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Lakshya JEE 2.0 2025",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "For JEE 2025 Aspirants",
+      "price": "₹4,999",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Yakeen NEET 2024",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "FOR NEET 2024",
+      "price": "₹4,800",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Junoon 2024",
+      "medium": "Hinglish",
+      "category": "PRE_FOUNDATION",
+      "subtitle": "For Class 7th Students",
+      "price": "₹2,000",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "IPMAT ACE",
+      "medium": "Hinglish",
+      "category": "IPMAT",
+      "subtitle": "Free Batch for IPMAT 2025 aspirants",
+      "price": "Free",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Lakshya NEET YT",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "Class 12th Batch for NEET Aspirants",
+      "price": "Free",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Yakeen NEET Hindi 3.0 2024",
+      "medium": "Hindi",
+      "category": "NEET",
+      "subtitle": "For NEET Aspirants",
+      "price": "₹3,500",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Arjuna NEET 3.0 2023",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "For 11th NEET 2024",
+      "price": "₹4,000",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "JEE Advanced Q&A (JEE Challengers by PW)",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "Targeted For JEE Advanced 2024",
+      "price": "Free",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "NCERT Line by Line (YAKEEN YT)",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "Yakeen YT",
+      "price": "Free",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Arjuna NEET 4.0 2024",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "For NEET Aspirants",
+      "price": "₹4,200",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Arjuna NEET Fastrack 2024",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "For Neet 2025",
+      "price": "₹3,600",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Vidyapeeth 38-LN201EA",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "",
+      "price": "Free",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "SSB Mantra",
+      "medium": "Hinglish",
+      "category": "NDA",
+      "subtitle": "For Targeting SSB Interviews",
+      "price": "₹2,499",
+      "seenOn": "all-batches"
+    },
+    {
+      "name": "Vidyapeeth 20-AN121EA",
+      "medium": "English",
+      "category": "NEET",
+      "subtitle": "",
+      "price": "Free",
+      "seenOn": "random-A"
+    },
+    {
+      "name": "IBPS SO LAW OFFICER FOUNDATION BATCH 2027",
+      "medium": "Hinglish",
+      "category": "Judiciary",
+      "subtitle": "Integrated Prelims, Mains and Interview Batch",
+      "price": "₹6,999",
+      "seenOn": "random-A"
+    },
+    {
+      "name": "SSC JE 2026 Fastrack (Paper 1+2) Batch - Civil",
+      "medium": "Hinglish",
+      "category": "AE/JE",
+      "subtitle": "Targeted Batch for SSC JE Aspirants",
+      "price": "₹1,699",
+      "seenOn": "random-A"
+    },
+    {
+      "name": "PW-SAT-Online 16-May 11th JEE",
+      "medium": "English",
+      "category": "IIT-JEE",
+      "subtitle": "For Class 11th",
+      "price": "Free",
+      "seenOn": "random-A"
+    },
+    {
+      "name": "Arjuna NEET Hindi 2.0 2027",
+      "medium": "Hindi",
+      "category": "NEET",
+      "subtitle": "for neet aspirants only",
+      "price": "₹5,200",
+      "seenOn": "random-A"
+    },
+    {
+      "name": "Vidyapeeth 16-LJ101EA 2025",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "Target for JEE Mains/ Advance 2026",
+      "price": "Free",
+      "seenOn": "random-A"
+    },
+    {
+      "name": "Pathshala P73-NF22EA 2026",
+      "medium": "Hinglish",
+      "category": "FOUNDATION",
+      "subtitle": "Class 9th",
+      "price": "Free",
+      "seenOn": "random-A"
+    },
+    {
+      "name": "M.Com Degree Program",
+      "medium": "English",
+      "category": "ONLINE_DEGREES",
+      "subtitle": "Only counselling is free for this batch",
+      "price": "Free",
+      "seenOn": "random-A"
+    },
+    {
+      "name": "UP Police SI 2 Star Daroga 2.0 Live Batch 2025",
+      "medium": "Hinglish",
+      "category": "UP Exams",
+      "subtitle": "UP Police SI 2 Star Daroga",
+      "price": "Free",
+      "seenOn": "random-A"
+    },
+    {
+      "name": "Samarth 3.0 2026: Computer Science",
+      "medium": "Hinglish",
+      "category": "CUET_PG",
+      "subtitle": "Targeted Batch for CUET PG 2026",
+      "price": "₹6,000",
+      "seenOn": "random-A"
+    },
+    {
+      "name": "Vidyapeeth 18-UP101EA 2024",
+      "medium": "Hinglish",
+      "category": "PRE_FOUNDATION",
+      "subtitle": "Class 8th",
+      "price": "Free",
+      "seenOn": "random-B"
+    },
+    {
+      "name": "Yogya - Banking Exam Support Program",
+      "medium": "Hinglish",
+      "category": "Banking",
+      "subtitle": "",
+      "price": "Free",
+      "seenOn": "random-B"
+    },
+    {
+      "name": "Vidyapeeth 23-AJ301EA 2026",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "Target for JEE Mains/ Advance 2028",
+      "price": "Free",
+      "seenOn": "random-B"
+    },
+    {
+      "name": "Vidyapeeth 64-PJ201MM 2026",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "MIP Doubt + Test",
+      "price": "Free",
+      "seenOn": "random-B"
+    },
+    {
+      "name": "PRYSSFG0745031126H12",
+      "medium": "Hinglish",
+      "category": "SSC OFFLINE",
+      "subtitle": "Targeted Batch for SSC Aspirants",
+      "price": "Free",
+      "seenOn": "random-B"
+    },
+    {
+      "name": "Vidyapeeth 12-UF153EA 2025",
+      "medium": "Hinglish",
+      "category": "FOUNDATION",
+      "subtitle": "Class 10th",
+      "price": "Free",
+      "seenOn": "random-B"
+    },
+    {
+      "name": "Vidyapeeth 13-LJ101MA 2025",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "",
+      "price": "Free",
+      "seenOn": "random-B"
+    },
+    {
+      "name": "GATE 2023- Instrumentation Engineering",
+      "medium": "Hinglish",
+      "category": "GATE",
+      "subtitle": "Targeted Batch for GATE Aspirants",
+      "price": "Free",
+      "seenOn": "random-B"
+    },
+    {
+      "name": "Vidyapeeth 49-AN101EA 2026",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "Target for NEET 2028",
+      "price": "Free",
+      "seenOn": "random-B"
+    },
+    {
+      "name": "Vidyapeeth 20-YN601EH 2025",
+      "medium": "Hindi",
+      "category": "NEET",
+      "subtitle": "Target for NEET 2026",
+      "price": "Free",
+      "seenOn": "random-B"
+    },
+    {
+      "name": "Arjuna 2.0 HS Bangla (Sem 2) 2026",
+      "medium": "Bangla",
+      "category": "SCHOOL_PREPARATION",
+      "subtitle": "Targeted batch for Bangla 11th boards",
+      "price": "Free",
+      "seenOn": "random-C"
+    },
+    {
+      "name": "LAXMI NAGAR-CA INTER BRIDGE BATCH SEP 2026",
+      "medium": "Hinglish",
+      "category": "CA_OFFLINE",
+      "subtitle": "Targeted Batch for CA Intermediate Aspirants",
+      "price": "Free",
+      "seenOn": "random-C"
+    },
+    {
+      "name": "Vidyapeeth 11-LJE05MA 2024",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "Target for JEE Mains/ Advance 2025",
+      "price": "Free",
+      "seenOn": "random-C"
+    },
+    {
+      "name": "Vidyapeeth 88-YN401MA 2026",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "Target for NEET 2027",
+      "price": "Free",
+      "seenOn": "random-C"
+    },
+    {
+      "name": "SBI PO 2023",
+      "medium": "Hinglish",
+      "category": "Banking",
+      "subtitle": "BANKING ASPIRANTS",
+      "price": "Free",
+      "seenOn": "random-C"
+    },
+    {
+      "name": "Vidyapeeth 41-AJ202MA 2025",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "Target for JEE Mains/ Advance 2027",
+      "price": "Free",
+      "seenOn": "random-C"
+    },
+    {
+      "name": "Vidyapeeth 27-AJ222MA 2025",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "Target for JEE Mains/ Advance 2027",
+      "price": "Free",
+      "seenOn": "random-C"
+    },
+    {
+      "name": "PW-SAT-Online 6th-June 12th JEE",
+      "medium": "English",
+      "category": "IIT-JEE",
+      "subtitle": "For Class 12th",
+      "price": "Free",
+      "seenOn": "random-C"
+    },
+    {
+      "name": "Design Pro 2026 Batch",
+      "medium": "Hinglish",
+      "category": "DESIGN",
+      "subtitle": "Targeted Batch for NIFT, NID, UCEED & other Design Exams",
+      "price": "₹25,000",
+      "seenOn": "random-C"
+    },
+    {
+      "name": "Vidyapeeth 47-AN531MA 2025",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "Target for NEET 2027",
+      "price": "Free",
+      "seenOn": "random-C"
+    },
+    {
+      "name": "Vidyapeeth 32-AJ302MA 2024",
+      "medium": "Bilingual",
+      "category": "IIT-JEE",
+      "subtitle": "",
+      "price": "Free",
+      "seenOn": "random-D"
+    },
+    {
+      "name": "Vidyapeeth 26-YN201MR 2024",
+      "medium": "Bilingual",
+      "category": "NEET",
+      "subtitle": "Target for NEET 2025",
+      "price": "Free",
+      "seenOn": "random-D"
+    },
+    {
+      "name": "Vidyapeeth 17-YN221MM 2026",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "MIP Doubt + Test",
+      "price": "Free",
+      "seenOn": "random-D"
+    },
+    {
+      "name": "Pathshala P63-NF11EA 2026",
+      "medium": "Hinglish",
+      "category": "FOUNDATION",
+      "subtitle": "CLASS 9",
+      "price": "Free",
+      "seenOn": "random-D"
+    },
+    {
+      "name": "Vidyapeeth 44-NF101EA",
+      "medium": "Hinglish",
+      "category": "BOARD EXAM",
+      "subtitle": "FOR 9TH CLASS",
+      "price": "Free",
+      "seenOn": "random-D"
+    },
+    {
+      "name": "Super 30 NDA (I) Offline 2027",
+      "medium": "Hinglish",
+      "category": "NDA",
+      "subtitle": "",
+      "price": "₹10,000",
+      "seenOn": "random-D"
+    },
+    {
+      "name": "Samarth 2.0 2026: General MBA",
+      "medium": "Hinglish",
+      "category": "CUET PG",
+      "subtitle": "Targeted Batch for CUET PG 2026",
+      "price": "₹6,000",
+      "seenOn": "random-D"
+    },
+    {
+      "name": "Pathshala AN21PM 2026",
+      "medium": "Hinglish",
+      "category": "NEET",
+      "subtitle": "11th NEET",
+      "price": "Free",
+      "seenOn": "random-D"
+    },
+    {
+      "name": "Geography 2026 Optional Test Series (Hinglish)",
+      "medium": "Hinglish",
+      "category": "UPSC",
+      "subtitle": "Optional Select 360",
+      "price": "₹3,000",
+      "seenOn": "random-D"
+    },
+    {
+      "name": "Vidyapeeth 20-AJ121MA",
+      "medium": "Hinglish",
+      "category": "IIT-JEE",
+      "subtitle": "Target for JEE 2025",
+      "price": "Free",
+      "seenOn": "random-D"
+    }
+  ],
+  "xylemBatches": [
+    {
+      "name": "XPL - NEET 2.0 [2026]",
+      "medium": "Malayalam",
+      "category": "NEET",
+      "subtitle": "Targeted Crash Batch for NEET 2026 Aspirants",
+      "price": "₹6,786",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "KINGS XI - NEET STATE [2027]",
+      "medium": "Malayalam",
+      "category": "NEET",
+      "subtitle": "Targeted batch for Plus One NEET 2028 Aspirants",
+      "price": "₹19,285",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "KINGS XI - NEET CBSE [2027]",
+      "medium": "Malayalam",
+      "category": "NEET",
+      "subtitle": "Targeted batch for Class 11 CBSE NEET 2028 Aspirants",
+      "price": "₹19,285",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "SUPER KINGS - NEET STATE [2027]",
+      "medium": "Malayalam",
+      "category": "NEET",
+      "subtitle": "Targeted batch for Plus Two NEET 2027 Aspirants",
+      "price": "₹24,999",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "SUPER KINGS - NEET CBSE [2027]",
+      "medium": "Malayalam",
+      "category": "NEET",
+      "subtitle": "Targeted batch for Class 12 CBSE NEET 2027 Aspirants",
+      "price": "₹24,999",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "DHEERA NEET [2027]",
+      "medium": "Malayalam",
+      "category": "NEET",
+      "subtitle": "Targeted batch for NEET 2027 Repeaters",
+      "price": "₹28,570",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "PHOENIX NEET [2027]",
+      "medium": "Malayalam",
+      "category": "NEET",
+      "subtitle": "Targeted Batch for NEET 2026 Repeaters & Re-repeaters",
+      "price": "₹28,570",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "KINGS XI - JEE STATE [2027]",
+      "medium": "Malayalam",
+      "category": "IIT-JEE",
+      "subtitle": "Targeted batch for Plus One JEE 2028 Aspirants",
+      "price": "₹19,285",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "KINGS XI - JEE CBSE [2027]",
+      "medium": "Malayalam",
+      "category": "IIT-JEE",
+      "subtitle": "Targeted batch for Class 11 CBSE JEE 2028 Aspirants",
+      "price": "₹19,285",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "SUPER KINGS - JEE STATE [2027]",
+      "medium": "Malayalam",
+      "category": "IIT-JEE",
+      "subtitle": "Targeted batch for Plus Two JEE 2027 Aspirants",
+      "price": "₹24,999",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "SUPER KINGS - JEE CBSE [2027]",
+      "medium": "Malayalam",
+      "category": "IIT-JEE",
+      "subtitle": "Targeted batch for Class 12 CBSE JEE 2027 Aspirants",
+      "price": "₹24,999",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "DHEERA JEE [2027]",
+      "medium": "Malayalam",
+      "category": "IIT-JEE",
+      "subtitle": "Targeted batch for JEE 2027 Repeaters",
+      "price": "₹28,570",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "FOCUS UPSC 26-27",
+      "medium": "Malayalam",
+      "category": "UPSC",
+      "subtitle": "Targeted Batch for UPSC Aspirants",
+      "price": "₹69,999",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "LMRP - JEE PHASE 2 [2026]",
+      "medium": "Malayalam",
+      "category": "IIT-JEE",
+      "subtitle": "Targeted batch for JEE Main Phase 2 2026 Aspirants",
+      "price": "₹5,058",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "ENGLISH EDGE",
+      "medium": "Malayalam",
+      "category": "Banking",
+      "subtitle": "Targeted Batch for Banking Aspirants",
+      "price": "₹5,000",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "UPSC 2027 - ONLINE DEMO BATCH [FREE]",
+      "medium": "Malayalam",
+      "category": "UPSC",
+      "subtitle": "Targeted Batch for UPSC Aspirants",
+      "price": "Free",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "SSC CGL REGULAR BATCH",
+      "medium": "Malayalam",
+      "category": "SSC",
+      "subtitle": "Targeted Batch for SSC CGL Aspirants",
+      "price": "₹9,000",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "SSC CHSL TIER 1 BATCH",
+      "medium": "Malayalam",
+      "category": "SSC",
+      "subtitle": "Targeted Batch for SSC CHSL Aspirants)",
+      "price": "₹6,000",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "RRB ALP CBT 1 BATCH",
+      "medium": "Malayalam",
+      "category": "Railway",
+      "subtitle": "Targeted Batch for RRB ALP Aspirants",
+      "price": "₹6,000",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "SSC CGL TIER 1 CRASH BATCH",
+      "medium": "Malayalam",
+      "category": "SSC",
+      "subtitle": "Targeted Batch for SSC CGL Aspirants",
+      "price": "₹3,000",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "SSC CGL PYQ CRASH BATCH",
+      "medium": "Malayalam",
+      "category": "SSC",
+      "subtitle": "Targeted Batch for SSC CGL Aspirants",
+      "price": "₹2,000",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "SBI PO & CLERK BATCH",
+      "medium": "Malayalam",
+      "category": "Banking",
+      "subtitle": "Targeted Batch for SBI PO & CLERK Aspirants",
+      "price": "₹10,000",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "GENERAL PSC FOUNDATION BATCH 4.0",
+      "medium": "Malayalam",
+      "category": "KPSC",
+      "subtitle": "Targeted Batch for KPSC Aspirants",
+      "price": "₹2,999",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "FIRE AND RESCUE OFFICER SPECIAL TOPIC",
+      "medium": "Malayalam",
+      "category": "KPSC",
+      "subtitle": "Targeted Batch for KPSC Aspirants",
+      "price": "₹1,799",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "M.E.M BATCH 2.0",
+      "medium": "Malayalam",
+      "category": "KPSC",
+      "subtitle": "Targeted Batch for KPSC Aspirants",
+      "price": "₹1,599",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "CPO/WCPO SPECIAL TOPIC BATCH [RECORDED]",
+      "medium": "Malayalam",
+      "category": "KPSC",
+      "subtitle": "Targeted Batch for KPSC Aspirants",
+      "price": "₹1,599",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "CIVIL EXCISE OFFICER SPECIAL TOPIC [RECORDED]",
+      "medium": "Malayalam",
+      "category": "KPSC",
+      "subtitle": "Targeted Batch for KPSC Aspirants",
+      "price": "₹1,599",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "COMPANY BOARD LGS CRASH BATCH",
+      "medium": "Malayalam",
+      "category": "KPSC",
+      "subtitle": "Targeted Batch for KPSC Aspirants",
+      "price": "₹1,999",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "NEET - ENDGAME [2026]",
+      "medium": "Malayalam",
+      "category": "NEET",
+      "subtitle": "Targeted Online Crash Batch For NEET 2026 Aspirants",
+      "price": "₹5,713",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "DEGREE PRELIMS BATCH [RECORDED]",
+      "medium": "Malayalam",
+      "category": "KPSC",
+      "subtitle": "Targeted Batch for PSC Aspirants",
+      "price": "₹2,999",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "CA INTER MAR26 - JAN27 ONLINE COM",
+      "medium": "Malayalam",
+      "category": "CA",
+      "subtitle": "Targeted batch for CA INTERMEDIATE Aspirants",
+      "price": "₹59,472",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "MALAYALAM OPTIONAL BATCH 2026-27 DEMO [FREE]",
+      "medium": "Malayalam",
+      "category": "UPSC",
+      "subtitle": "Targeted Batch for UPSC Aspirants",
+      "price": "Free",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "FOCUS UPSC 2.0 [2026-2027]",
+      "medium": "Malayalam",
+      "category": "UPSC",
+      "subtitle": "Targeted Batch for UPSC Aspirants",
+      "price": "₹69,999",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "UPSC 2027 - ONLINE DEMO BATCH 2.0 [FREE]",
+      "medium": "Bilingual",
+      "category": "UPSC",
+      "subtitle": "Targeted Batch for UPSC Aspirants",
+      "price": "Free",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "XYLEM SCHOOL IAS LEVEL 1 DEMO BATCH [FREE]",
+      "medium": "Malayalam",
+      "category": "UPSC",
+      "subtitle": "Targeted Batch for Junior UPSC Aspirants",
+      "price": "Free",
+      "seenOn": "xylem"
+    },
+    {
+      "name": "XYLEM SCHOOL IAS LEVEL 2 DEMO BATCH [FREE]",
+      "medium": "Malayalam",
+      "category": "UPSC",
+      "subtitle": "Targeted Batch for Junior UPSC Aspirants",
+      "price": "Free",
+      "seenOn": "xylem"
+    }
+  ],
+  "urls": {
+    "portalUrls": [
+      "https://stream.aryavidya.cc/",
+      "https://stream.aryavidya.cc/robots.txt (content-signals only, no rules/sitemap line)",
+      "https://stream.aryavidya.cc/sitemap.xml (404 - none)",
+      "https://stream.aryavidya.cc/play.php (player shell; needs params+key)",
+      "https://stream.aryavidya.cc/downloader.js/ (In-Browser Downloader; token ~8759h, 5-download limit, 10GB free)",
+      "https://stream.aryavidya.cc/#/batches",
+      "https://stream.aryavidya.cc/#/xylem",
+      "https://stream.aryavidya.cc/#/history",
+      "Quick Hub search overlay (global)",
+      "SPA 404 for unknown hash-routes"
+    ],
+    "marketingUrls": [
+      "https://aryavidya.cc/ (=/index.html, /index.php)",
+      "https://aryavidya.cc/robots.txt (Allow /, /index.html, /index.php, /about.html, /amp/, /sitemap.xml; Sitemap line; crawl-delay 0)",
+      "https://aryavidya.cc/sitemap.xml (4 URLs, lastmod 2026-10-18)",
+      "https://aryavidya.cc/about.html",
+      "https://aryavidya.cc/amp/",
+      "https://aryavidya.cc/app-maintain.html"
+    ],
+    "external": [
+      "PW CDN static.pw.live + d2bps9p1kiy4ka.cloudfront.net (org 5eb393ee95fab7468a79d189)",
+      "pw.live/watch player assets",
+      "anything.notte.cc marketplace listing (play.php param names only)"
+    ],
+    "fullInventory": "ARYAVIDYA-URLS.md"
+  }
 }
