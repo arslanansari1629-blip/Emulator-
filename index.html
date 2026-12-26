@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudyRays Clone — Udaan 2.0 UP Board 2027 (English Medium) Class 10th</title>
+<meta name="description" content="Clone of the StudyRays batch viewer: Udaan 2.0 UP Board 2027 English Medium Class 10th — subjects, chapters, lectures, notes, DPPs, tests and player.">
+<link rel="icon" href="icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b1220">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js"></script>
+</head>
+<body>
+
+<!-- ══════════ ACCESS KEY GATE (replica of task-verify.php) ══════════ -->
+<div id="gate" class="gate hidden" role="dialog" aria-modal="true">
+  <div class="gate-card">
+    <a id="gateTutorial" class="btn btn-red" target="_blank" rel="noopener" href="https://youtu.be/bCLaPZiYhkc">▶ Watch Tutorial on YouTube</a>
+    <h1>Generate a free access key to use our site for the next <b>24 hours</b>.</h1>
+    <p class="muted">Please use our website in <b>Google Chrome browser</b>.<br>Using other browsers may cause key generation issues.</p>
+    <div id="gateState">
+      <button id="genKeyBtn" class="btn btn-grad big">🔑 Generate Free Access Key</button>
+      <div id="keyOut" class="hidden">
+        <div class="key-box">Your Access Key<br><code id="keyText"></code><br><span id="keyExpiry" class="muted small"></span></div>
+        <button id="enterBtn" class="btn btn-grad big">Enter Website →</button>
+      </div>
+    </div>
+    <button id="skipGate" class="linkbtn">Open the batch directly (demo, no key) →</button>
+    <div class="gate-foot">
+      <img class="avatar" alt="StudyRays" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCg5id4_FFO1s3IBkcNdWmvE-tkQ_RaZcFiA&s">
+      <div><h2>StudyRays Official</h2><p class="muted">Official Announcements</p></div>
+    </div>
+    <div id="gatePosts" class="posts"></div>
+  </div>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="logo">🎓</span>
+    <span><b>StudyRays</b><small>Clone • Emulator</small></span>
+  </a>
+  <div class="searchwrap">
+    <input id="globalSearch" type="search" placeholder="🔍 Search lectures, chapters, subjects…  ( / )" autocomplete="off">
+    <div id="searchResults" class="search-results hidden"></div>
+  </div>
+  <nav class="topnav">
+    <a href="#/">🏠 Batches</a>
+    <a href="#/continue">▶ Continue Watching</a>
+    <button id="settingsBtn" class="iconbtn" title="Settings / Sync real content">⚙</button>
+    <button id="themeBtn" class="iconbtn" title="Toggle theme">🌙</button>
+  </nav>
+</header>
+
+<main id="app" class="wrap" aria-live="polite"></main>
+
+<footer class="footer">
+  <div>🎓 <b>StudyRays Clone</b> — replica of the batch viewer at <span class="mono" id="srcHost">streamfiles.eu.org</span></div>
+  <div class="muted">Batch <span class="mono">6a2f8700e69e12c314e276b7</span> • Udaan 2.0 UP Board 2027 (English Medium) Class 10th • Lectures play from URLs you sync/import in ⚙ Settings.</div>
+  <div class="footerlinks">
+    <a target="_blank" rel="noopener" href="https://youtu.be/bCLaPZiYhkc">▶ Tutorial Video</a>
+    <a target="_blank" rel="noopener" href="https://t.me/s/studyrays_ccc">✈ Telegram Announcements</a>
+    <button class="linkbtn" id="footSettings">⚙ Sync / Import real content</button>
+    <button class="linkbtn" id="resetKey">🔑 Reset access key</button>
+  </div>
+</footer>
+
+<!-- Settings / Sync modal -->
+<div id="settingsModal" class="modal hidden">
+  <div class="modal-card">
+    <button class="x" data-close>✕</button>
+    <h2>⚙ Settings — Sync real content from the original site</h2>
+    <p class="muted">The structure (subjects → chapters → lectures) is built-in. To play the <b>real</b> lecture videos, point this clone at the original site's API (base URL) with your own access key — everything is fetched in your browser and saved on this device.</p>
+    <label>Original site API base URL<input id="cfgBase" type="url" placeholder="https://streamfiles.eu.org"></label>
+    <label>Batch ID<input id="cfgBatch" type="text" placeholder="6a2f8700e69e12c314e276b7"></label>
+    <label>Your access key (optional, for the original site)<input id="cfgKey" type="text" placeholder="paste key generated on the original site"></label>
+    <label>CORS proxy prefix (optional)<input id="cfgProxy" type="text" placeholder="https://corsproxy.io/?u=  — leave empty if API allows CORS"></label>
+    <div class="row">
+      <button id="syncBtn" class="btn btn-grad">⇩ Sync from original site</button>
+      <button id="loadDemoBtn" class="btn btn-ghost">↺ Load demo catalogue</button>
+    </div>
+    <p id="syncStatus" class="muted small"></p>
+    <hr>
+    <h3>Import catalogue JSON</h3>
+    <p class="muted small">Format: <code>{ "subjects":[{ "name":"Physics", "chapters":[{ "title":"Light", "lectures":[{ "title":"Lecture 1", "type":"video", "src":"https://…/video.m3u8", "duration":"32:10" }] }] }] }</code> — also accepts <code>topics/videos</code> &amp; <code>url/video_url/file_url</code> field names.</p>
+    <textarea id="importText" rows="6" placeholder='{"subjects":[…]}'></textarea>
+    <div class="row">
+      <label class="btn btn-ghost filebtn">📂 Choose JSON file<input id="importFile" type="file" accept=".json,application/json" hidden></label>
+      <button id="importBtn" class="btn btn-grad">Import JSON</button>
+      <button id="exportBtn" class="btn btn-ghost">⬇ Export current catalogue</button>
+    </div>
+    <p id="importStatus" class="muted small"></p>
+  </div>
+</div>
+
+<!-- Player modal -->
+<div id="playerModal" class="modal hidden">
+  <div class="modal-card player-card">
+    <button class="x" data-close>✕</button>
+    <div id="playerBody"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

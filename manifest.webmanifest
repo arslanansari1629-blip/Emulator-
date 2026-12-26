@@ -1,0 +1,9 @@
+{
+  "name": "StudyRays Clone — Udaan 2.0 UP Board 2027 Class 10th",
+  "short_name": "StudyRays Clone",
+  "start_url": "./#/batch/6a2f8700e69e12c314e276b7?type=new&batchName=Udaan%202.0%20UP%20Board%202027%20(English%20Medium)%20Class%2010th",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

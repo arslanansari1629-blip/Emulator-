@@ -1,0 +1,8 @@
+{
+  "name": "emulator-studyrays-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clone of the StudyRays / streamfiles.eu.org batch viewer — Udaan 2.0 UP Board 2027 (English Medium) Class 10th (batch 6a2f8700e69e12c314e276b7)",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
