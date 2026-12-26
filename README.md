@@ -1,5 +1,7 @@
 # StudyRays Clone — Emulator
 
+**🔴 Live site: https://pwarvibe.vercel.app** (Vercel project `pwarvibe`, production deployment `dpl_C7WxyKownnEvnVsSfidX8jQrXV5B`)
+
 A full clone of the **streamfiles.eu.org / StudyRays** batch-viewer site, rebuilt
 in this repository for the batch you linked:
 
