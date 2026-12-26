@@ -1,30 +1,32 @@
-# StudyRays / streamfiles.eu.org — Complete Batch, URL & Content Catalog
+# PW-Only Catalog — streamfiles.eu.org / StudyRays (Physics Wallah)
 
-_Captured 26 Dec 2026 from the network's **publicly rendered** pages (main gate, portal directory, and each portal's course listing). Machine-readable mirror: [`batches-catalog.json`](batches-catalog.json)._
+_Captured 26 Dec 2026. Other platforms (CDS, IIT, Motion, Allen, VidyaKool, …) have been **removed** from this catalog per request — the previous multi-platform version remains in git history (`ec9f5ea`) if ever needed. Machine-readable mirror: [`batches-catalog.json`](batches-catalog.json)._
 
-> **Access boundary (honest note):** `https://streamfiles.eu.org/index.php` redirects to
-> `task-verify.php` — the 24-hour access-key gate. The main Pw batch list and every lecture's
-> stream/file URLs sit **behind that key**, so they are not publicly enumerable and were **not**
-> extracted here (no key bypass was performed). Everything below is what the network renders
-> without a key: portal listings, batch names, subject/lecture counts, and public topic URLs.
-> To load real lecture streams into *your* clone, use the site's ⚙ Settings → Sync with a key
-> you generated yourself, or Import JSON (see README).
+> **Gate boundary:** `https://streamfiles.eu.org/index.php` redirects to `task-verify.php`
+> (24-hour free access key). The full Pw list and lecture stream/file URLs sit behind that key
+> (and aggregator portals sit behind their own token APIs), so the complete 14,000+ enumeration
+> and gated streams were **not** extracted and no key bypass was performed. Below is everything
+> PW-related that renders **publicly**: the portal/gate URLs, verified Pw batches with real PW
+> batch IDs from public front pages, and one batch's full public subject content.
 
 ---
 
-## 1. Main site & gate
+## 1. The PW subdomain question — where PW actually lives
 
-| URL | What it is |
+| Finding | Detail |
 |---|---|
-| `https://streamfiles.eu.org/index.php` | Main entry → redirects to the access-key gate |
-| `https://streamfiles.eu.org/task-verify.php` | Gate: “Generate a free access key … next 24 hours”, Chrome notice, tutorial `https://youtu.be/bCLaPZiYhkc`, StudyRays Official announcements |
-| `https://streamfiles.eu.org/index.php#batch/6a2f8700e69e12c314e276b7?type=new&batchName=Udaan%202.0%20UP%20Board%202027%20(English%20Medium)%20Class%2010th` | Deep link format for Pw batches (the batch cloned in this repo) |
-| `https://studyrays.cc/` | Pw (Beta) main portal (JS app; list loads behind the key) |
-| `https://studyrays.cc/nt` | StudyRays CDN landing (“Fastest CDN for institutes”) |
-| `https://testfile.eu.org/` | Video-player host (“Pi”) — currently serving the host's default page (IP-changed notice) |
-| `https://cutt.ly/studyrays` | Official Telegram (linked from the portal directory) |
+| Main PW portal on streamfiles | `https://streamfiles.eu.org/index.php` → `https://streamfiles.eu.org/task-verify.php` (key gate, tutorial `https://youtu.be/bCLaPZiYhkc`) |
+| “Pw (Beta)” in the portal directory | `https://studyrays.cc/` — title _“StudyRays - Peedaablhoo Clone”_; announcements call it **Pedablu + Khazana, main site for courses** |
+| Is there a `pw.*` subdomain on streamfiles.eu.org? | **No** — the directory (`others.streamfiles.eu.org`) lists Pw only as the main site / `studyrays.cc`. `browser.php` did not render to the fetcher |
+| Player host (“Pi”) | `https://testfile.eu.org/` (currently the host's default page) |
+| Where the “14,000+ batches” figure appears | PW aggregator portals built on the PW catalog: **AkkiStudyX** (`pw.akkistudyx.in`) shows “14,157 Batches Online / Showing 10 of 14157 batches”, a NextStudy clone shows **14,201**, PWX advertises **12,000+**. All render the *same* PW batch IDs (see §3). StudyRays' own announcements claim “200+ new batches added” and a test panel with “500+ valid batches” |
+| Aggregator search | `https://pw.akkistudyx.in/study/batches/deep-search` (“Can't find your batch? Try Deep Search”) |
 
-**Known Pw batches on the main portal** (public PW listings; deep-link pattern above):
+_The 14k totals count every PW catalog record those portals index (batches + test series + sub-batches). The full list is paginated behind their APIs/tokens — only the front-page batches below render publicly._
+
+## 2. Streamfiles Pw batches (known deep links)
+
+Deep-link pattern: `https://streamfiles.eu.org/index.php#batch/<id>?type=new&batchName=<name>`
 
 | Batch ID | Batch | Medium | Validity |
 |---|---|---|---|
@@ -34,252 +36,60 @@ _Captured 26 Dec 2026 from the network's **publicly rendered** pages (main gate,
 | `udaan1-hin` | Udaan UP Board 2027 (Hindi Medium) Class 10th | Hindi | 6 Apr 2026 – 1 Apr 2027 |
 | `yt-notes-10` | YouTube Notes Class 10 UP Board | Bilingual | 1 Aug 2026 – 1 Apr 2027 |
 
-_The full Pw catalog (hundreds of batches) is only rendered after key generation on `task-verify.php`; it cannot be listed from outside the gate._
+Featured deep link: `https://streamfiles.eu.org/index.php#batch/6a2f8700e69e12c314e276b7?type=new&batchName=Udaan%202.0%20UP%20Board%202027%20(English%20Medium)%20Class%2010th` — this clone's live site for it is https://pwarvibe.vercel.app (subjects → chapters → lectures built in).
 
----
+## 3. Verified real PW batches (public front pages, real PW batch IDs)
 
-## 2. Portal directory — `https://others.streamfiles.eu.org/`
+Rendered identically on AkkiStudyX (`https://pw.akkistudyx.in/study/batches/<id>`) and PWX (`https://pwx.pages.dev/batch/<id>`):
 
-| Portal | URL | Capture status |
+| # | Batch | PW Batch ID | For | Dates (as rendered) | List price |
+|---|---|---|---|---|---|
+| 1 | Arjuna JEE 2027 | `698ad3519549b300a5e1cc6a` | IIT-JEE Aspirants · Hinglish | 12 Apr 2026 – 30 Jun 2028 | ₹2,199 |
+| 2 | Lakshya JEE 2027 | `6779345c20fa0756e4a7fd08` | JEE Aspirants · Hinglish | 25 Mar 2026 – 30 Jun 2027 | ₹1,499 |
+| 3 | Prayas 2027 | `698ad35209494b495cfcc9c4` | IIT-JEE Aspirants · Hinglish | 21 Apr 2026 – 30 Jun 2027 | ₹1,499 |
+| 4 | PARISHRAM 2027 (Class 12th) | `697cddabf050baa08837223e` | Class 12th CBSE · Hinglish | 22 Apr 2026 – 31 Mar 2027 | ₹1,199 |
+| 5 | Yakeen 2027 | `69897f0a4c12aeb013d4ea52` | NEET Aspirants · Hinglish | 14 Apr 2026 – 30 Jun 2027 | ₹3,499 |
+| 6 | Caiib Fastrack + MCQ Batch Dec 2026 with Test Series | `6ad06016c385d2692cc98989` | CAIIB aspirants (Dec 2026) | 27 Oct 2027 – 30 Jul 2048 (as rendered) | ₹2,799 |
+| 7 | Super 1500 GATE 2028 Batch - (Hinglish) - Computer Science | `68bfffbdde17e1c7edf6e34f` | GATE Aspirants | 26 Sep 2027 – 30 Mar 2028 | ₹1,500 |
+| 8 | Super 1500 GATE 2028 Batch - (Hinglish) - Civil | `68bfffbee313bed3a8b9ace2` | GATE Aspirants | 26 Sep 2027 – 30 Mar 2028 | ₹1,500 |
+| 9 | PW Institute Of Innovation - School of Technology | `6b2bc6cacf4f3c13355961fb` | — · Hinglish | 31 Jul 2027 – 31 Jul 2030 | ₹500 |
+| 10 | Uday Maharashtra (Class 11th) 2028 | `6aec60ded15c522d06b54294` | Class 11th Maharashtra Board · Bilingual | 18 Jul 2027 – 31 May 2028 | ₹3,700 |
+| 11 | Parishram 2028 Class 12th Commerce | `69958addd082c9bf77ed2c9a` | Class 12th Commerce 2028 | — | — |
+| 12 | NEEV 2028 (Class 9th) Maharashtra | `6aec6630c85bbe1d22845704` | Class 9th Maharashtra Board | — | — |
+| 13 | Pragati 2 PUC 2028 | `6ae08ddac5c318ccf9d4cff2` | 2nd PUC · Kannada | — | — |
+| 14 | Select 360 - Mains Test Series 2027 (हिंदी) | `6aca0b5618a51d79e757e94f` | Mains Test Series Select 360 | — | — |
+| 15 | Select 360 - Mains Test Series 2027 (English) | `6aca09d42199408df0c8a8d1` | Mains Test Series Select 360 | — | — |
+| 16 | Infinite Practice | slug `infinite-practice` (`https://pwx.pages.dev/batch/infinite-practice`) | JEE & NEET Question Practice | — | — |
+
+## 4. Real content sample — Arjuna JEE 2027 (`698ad3519549b300a5e1cc6a`)
+
+Public batch page: `https://pwx.pages.dev/batch/698ad3519549b300a5e1cc6a` · Calendar: `https://pwx.pages.dev/batch/698ad3519549b300a5e1cc6a/calendar`
+**12 subjects · 1,265 lectures** (subject URL pattern: `/batch/<batchId>/subject/<subjectId>`):
+
+| Subject (teacher) | Lectures | Subject ID |
 |---|---|---|
-| Pw (Beta) | `https://studyrays.cc/` | JS shell only |
-| Allen | `https://others.streamfiles.eu.org/allen/` | ✔ listed below |
-| Unacademy | `https://uc.streamfiles.eu.org/index.php` | fetch failed at capture |
-| Apni Kaksha | `https://others.streamfiles.eu.org/apni-kaksha/index.php` | HTTP 500 at capture |
-| IIT School | `https://others.streamfiles.eu.org/iit/` | ✔ listed below |
-| Motion Learning | `https://others.streamfiles.eu.org/motion/` | ✔ listed below (deepest data) |
-| CareerWill | `https://others.streamfiles.eu.org/cw/` | HTTP 500 at capture |
-| KGS | `https://others.streamfiles.eu.org/kgs/` | HTTP 500 at capture |
-| Next Toppers | `https://others.streamfiles.eu.org/nt/` | HTTP 500 at capture (indexed sample below) |
-| Vidyakul | `https://others.streamfiles.eu.org/vidyakul/` | HTTP 500 at capture (indexed sample below) |
-| KD Live | `https://others.streamfiles.eu.org/kdlive/` | HTTP 500 at capture |
-| Education Baba | `https://others.streamfiles.eu.org/educationbaba/` | HTTP 500 at capture |
+| Physics (Saleem Ahmad Sir) | 242 | `6a6b44faf834f38ed6f9120d` |
+| Physics (Rajwant Singh Sir) | 176 | `69b5698ee506a608ee297ed1` |
+| Maths (Sachin Jakhar Sir) | 157 | `69b569e8cd9eea58b9fe60da` |
+| Maths (Amarnath Anand Sir) | 150 | `69b5729d45cca26612727f1a` |
+| Physics (Varun Chauhan Sir) | 141 | `69b572f65582e24e8c2c361e` |
+| Physical Chemistry (Rahul Dudi Sir) | 114 | `69b569aeeffdf9567d75f816` |
+| Physical Chemistry (Vijay Kumar Tripathi Sir) | 89 | `69b572d3c9a2b804fd67bbc5` |
+| Inorganic Chemistry (Amitabh Sharma Sir) | 80 | `69b56a34e90793e4f312def2` |
+| Inorganic Chemistry (Kunwar Om Pandey Sir) | 49 | `69b569cab32b3601588a690b` |
+| Notices | 32 | `698ae58023bc359b58a8c234` |
+| Organic Chemistry (Pankaj Sijariya Sir) | 19 | `69b5746d613c5163ab7a709e` |
+| Organic Chemistry (Ashutosh Gautam Sir) | 16 | `69b57278504f6b8cced25f84` |
 
----
+Today's-classes sample from the same page: “Gravitation 5 : Questions” — Physics by Rajwant Singh Sir, 08:00–11:30 (Live); “Gravitation 7 : Questions” — Physics by Varun Chauhan Sir, 08:00–11:30 (Live); “Some Basic principles and Techniques GOC 5 …” — Organic Chemistry by Pankaj Sijariya Sir, 05:30–07:21 (Ended); “General Organic Chemistry 6 …” — Organic Chemistry by Ashutosh Gautam Sir, 05:30–07:22 (Ended).
 
-## 3. CDS Journey — `https://cds.streamfiles.eu.org/` (16 batches)
+## 5. Totals & how the full list is reached
 
-| # | Batch | Exam | Subjects | Lectures |
-|---|---|---|---|---|
-| 1 | Alpha MATH Batch (CDS-1 2026) | CDS | 1 | 96 |
-| 2 | Alpha OTA Batch (CDS-1 2026) | CDS | 18 | 255 |
-| 3 | Bravo GAT Batch (NDA-1 2026) | NDA | 17 | 239 |
-| 4 | Bravo MATH Batch (NDA-1 2026) | NDA | 2 | 119 |
-| 5 | CAPF Paper 1 + Paper 2 Delta Batch (CAPF 2026) | CAPF | 16 | 212 |
-| 6 | CAPF Paper 1 + Paper 2 Delta batch (CAPF 2026) | CAPF | 21 | 280 |
-| 7 | CAPF Paper 2 Delta batch (CAPF 2026) | CAPF | 9 | 103 |
-| 8 | ECHO BATCH (AFCAT 2 2026) | AFCAT | 9 | 60 |
-| 9 | FOXTROT BATCH (AFCAT 2 2026) | AFCAT | 6 | 30 |
-| 10 | GOLF MATH BATCH (CDS-2 2026) | CDS | 1 | 17 |
-| 11 | GOLF OTA BATCH (CDS-2 2026) | CDS | 8 | 36 |
-| 12 | HOTEL BATCH (NDA-2 2026) | NDA | 10 | 55 |
-| 13 | Xray batch | Legacy | 1 | 339 |
-| 14 | yankee batch | Legacy | 1 | 66 |
-| 15 | zulu maths | Legacy | 1 | 91 |
-| 16 | zulu ota | CDS | 1 | 233 |
-
-All are labelled “FREE” on the portal. Total shown: **2,231 lectures across 122 subject-slots**.
-
-## 4. IIT School — `https://others.streamfiles.eu.org/iit/` (12 batches)
-
-| # | Batch | Tagline |
-|---|---|---|
-| 1 | Batch 11 | Foundation for Excellence |
-| 2 | JEE Advance Rankers Batch (JA - 2024) | Advanced Program |
-| 3 | Vijay 2.0 PCM (Class 11) | Class 11 Specialized |
-| 4 | Star Batch (11th) | Rankers Program |
-| 5 | Safalta Batch (11th) | Rankers Program |
-| 6 | Dropper Test Series JEE - 2025 (Mains & Adv) | Expert Preparation |
-| 7 | Weekly Quiz Contest Class 11th&12th | Test Your Knowledge |
-| 8 | Vijeta 4.0 ( Class 12th) | 12th Program |
-| 9 | JA Rankers Batch ( 2025 ) | Rankers Program |
-| 10 | Vijeta Silver Batch (PCM) | Class 12th batch |
-| 11 | Vishesh 4.0 PCM (Class Dropper) | Dropper Program |
-| 12 | Test Series (Class 11) | Comprehensive Assessments |
-
-## 5. Motion Learning — `https://others.streamfiles.eu.org/motion/` (5 courses, with deep URLs)
-
-| # | Course | Subjects (portal header) | URL |
-|---|---|---|---|
-| 1 | Aarambh Batch | 15 | `https://others.streamfiles.eu.org/motion/subjects.php?course_id=213` |
-| 2 | Lakshya Batch | 14 | `https://others.streamfiles.eu.org/motion/subjects.php?course_id=214` |
-| 3 | Jee 12 English | 6 | `https://others.streamfiles.eu.org/motion/subjects.php?course_id=13` |
-| 4 | Star Batch Dropper | 5 | `https://others.streamfiles.eu.org/motion/subjects.php?course_id=229` |
-| 5 | 12th English live | 13 | `https://others.streamfiles.eu.org/motion/subjects.php?course_id=207` |
-
-### 5.1 Aarambh Batch (course_id=213) — subjects
-
-Subjects page shows 4 subjects with content (portal header count differs):
-
-| Subject | subject_id | Topics (topics page) | Videos (subjects page) | Topics URL |
-|---|---|---|---|---|
-| Physics | 1 | 17 | 45 | `https://others.streamfiles.eu.org/motion/topics.php?subject_id=1&course_id=213` |
-| Chemistry | 2 | 11 | 32 | `https://others.streamfiles.eu.org/motion/topics.php?subject_id=2&course_id=213` |
-| Maths | 3 | 10 | 22 | `https://others.streamfiles.eu.org/motion/topics.php?subject_id=3&course_id=213` |
-| Information | 50 | 12 | 42 | `https://others.streamfiles.eu.org/motion/topics.php?subject_id=50&course_id=213` |
-
-### 5.2 Aarambh — every topic + content URL
-
-Content URL pattern: `https://others.streamfiles.eu.org/motion/content.php?subject_id=<sid>&course_id=213&topic_id=<tid>` (each topic page offers Videos / Notes / DPP).
-
-**Physics (subject_id=1)** — 17 topics:
-
-| topic_id | Topic | topic_id | Topic |
-|---|---|---|---|
-| 1 | Units & Dimensions and Basic Maths | 11 | Sound Waves |
-| 2 | Vector & Calculus | 12 | Heat-1 |
-| 3 | Kinematics | 13 | Heat-2 |
-| 4 | Constraint Motion NLM Friction | 14 | Thermal Expansion + Elasticity |
-| 5 | Circular Motion | 15 | Fluid |
-| 6 | Work, Power & Energy | 16 | Surface Tension & Viscosity |
-| 7 | Center of Mass | 18 | Geo Optics |
-| 8 | Rotational Motion | | |
-| 9 | Simple Harmonic Motion | | |
-| 10 | Waves | | |
-
-**Chemistry (subject_id=2)** — 11 topics:
-
-| topic_id | Topic | topic_id | Topic |
-|---|---|---|---|
-| 35 | Periodic Table | 61 | Nomenclature of Organic Compound (IUPAC) |
-| 40 | Atomic Structure | 64 | Chemical Bonding |
-| 41 | Gaseous State | 158 | Stoichiometry (I) /Mole |
-| 42 | Chemical Equilibrium | 165 | GOC |
-| 45 | Stoichiometry (II)/Redox Reactions | 228 | Chemical Kinetics |
-| 47 | Isomerism | | |
-
-## 6. Allen — `https://others.streamfiles.eu.org/allen/`
-
-Single program rendered: **NEET Batch** — “Comprehensive preparation for medical entrance examinations”, flow: Subjects → Subject Topics → Topic Content.
-
-## 7. VidyaKool — `https://vidyakool.streamfiles.eu.org/` (108 cards captured; infinite-scroll continues beyond)
-
-| # | Batch | Subjects | Lectures | Medium |
-|---|---|---|---|---|
-| 1 | कक्षा 10वीं विजय Reloaded बैच 2026 | 10 | 153 | Hindi |
-| 2 | कक्षा 10वीं Master Batch 2026 | 10 | 242 | Hindi |
-| 3 | कक्षा 10वीं विजय बैच 2026 | 12 | 919 | Hindi |
-| 4 | कक्षा 10वीं लक्ष्य बैच 2026 | 10 | 60 | Hindi |
-| 5 | Vijay Batch 2027 | 26 | 404 | Hindi |
-| 6 | Vijay Batch 2027 | 10 | 8 | Hindi |
-| 7 | Spoken English Special - Recorded Course | 4 | 53 | Hindi |
-| 8 | कक्षा 12वीं हिंदी साहित्य : हुंकार Batch 2023-24 | 1 | 35 | Hindi |
-| 9 | कक्षा 12वीं आर्गेनिक केमिस्ट्री : हुंकार Batch 2023-24 | 1 | 66 | Hindi |
-| 10 | कक्षा 12वीं भौतिक विज्ञान - विद्याकुल लैब्स | 1 | 19 | Hindi |
-| 11 | कक्षा 12वीं रसायन विज्ञान - विद्याकुल लैब्स | 1 | 18 | Hindi |
-| 12 | कक्षा 12वीं जीव विज्ञान - विद्याकुल लैब्स | 1 | 18 | Hindi |
-| 13 | Hunkaar Reloaded Batch 2026 | 12 | 649 | Hinglish |
-| 14 | कक्षा 12वीं Super 100 Batch 2026 | 12 | 85 | Hindi |
-| 15 | कक्षा 12वीं Agni Batch 2026 | 12 | 278 | Hindi |
-| 16 | कक्षा 12वीं Sankalp Batch 2025 - 26 | 12 | 910 | Hindi |
-| 17 | Hunkaar Batch 2026 | 18 | 1178 | Hindi |
-| 18 | कक्षा 12वीं Master Batch 2026 | 12 | 298 | Hindi |
-| 19 | संघर्ष Batch 2026 | 16 | 359 | Hindi |
-| 20 | Hunkaar Batch 2027 | 18 | 943 | Hindi |
-| 21 | Hunkaar Batch 2027 | 12 | 10 | Hindi |
-| 22 | Hunkaar Reloaded Batch 2026 | 12 | 217 | Hinglish |
-| 23 | Cuet Science & Arts General Knowledge & Current Affairs : Sambhav Science Batch 2026 | 1 | 14 | Hinglish |
-| 24 | Cuet Arts Geography : Sambhav Arts Batch 2026 | 1 | 15 | Hindi |
-| 25 | Cuet Science & Arts General Knowledge & Current Affairs : Sambhav Science Batch 2026 | 1 | 32 | Hinglish |
-| 26 | Cuet General Science : Sambhav Science Batch 2026 | 1 | 5 | Hinglish |
-| 27 | Cuet Science Math : Sambhav Science Batch 2026 | 1 | 42 | Hinglish |
-| 28 | Cuet Arts Geography : Sambhav Arts Batch 2026 | 1 | 40 | Hindi |
-| 29 | Cuet Science & Arts English : Sambhav Science Batch 2026 | 1 | 53 | Hindi |
-| 30 | Cuet Arts History : Sambhav Arts Batch 2026 | 1 | 44 | Hindi |
-| 31 | Cuet Science & Arts Reasoning And Ability : Nirnay Practice Series Batch 2025 | 1 | 5 | Hinglish |
-| 32 | Cuet Arts Economics : Nirnay Practice Series Batch 2025 | 1 | 5 | Hinglish |
-| 33 | Hunkaar Arts Reloaded Batch 2026 | 14 | 729 | Hindi |
-| 34 | कक्षा 10वीं प्रहार बैच 2022-23 | 8 | 81 | Hindi |
-| 35 | कक्षा 12वीं हिंदी 2025-26 | 1 | 109 | Hindi |
-| 36 | कक्षा 12वीं हिंदी : हुंकार Batch 2026 | 1 | 192 | Hindi |
-| 37 | कक्षा 12वीं हिंदी : संघर्ष Batch 2026 | 1 | 8 | Hindi |
-| 38 | कक्षा 12वीं हिंदी : हुंकार Batch 2027 | 1 | 1 | Hindi |
-| 39 | कक्षा 11वीं हिंदी : हुंकार Batch 2026 | 1 | 156 | Hindi |
-| 40 | कक्षा 11वीं हिंदी : Neev Batch 2026 | 1 | 4 | Hindi |
-| 41 | कक्षा 12वीं हिंदी : अग्नि Batch 2026 | 1 | 30 | Hindi |
-| 42 | कक्षा 12वीं हिंदी : Master Batch 2026 | 1 | 58 | Hindi |
-| 43 | कक्षा 11वीं हिंदी : हुंकार Reloaded Batch 2026 | 1 | 35 | Hindi |
-| 44 | कक्षा 12वीं हिंदी : हुंकार Reloaded Batch 2026 | 1 | 37 | Hindi |
-| 45 | कक्षा 12वीं हिंदी : Super 100 Batch 2026 | 1 | 8 | Hindi |
-| 46 | Mix Demo Testing | 6 | 20 | Hindi |
-| 47 | Diwali Testing Class | 0 | Total Classes: 0 | Hindi |
-| 48 | Class 11th Youtube Course | 1 | 8 | Hinglish |
-| 49 | Class 8 Science Full Course | 1 | 14 | Hindi |
-| 50 | Class 9th Hunkaar English Medium | 4 | 288 | Hinglish |
-| 51 | Class 10th Hunkaar English Medium | 4 | 347 | Hinglish |
-| 52 | Class 12th Chemistry Practical Labs | 1 | 6 | Hindi |
-| 53 | Class 12th Vijay Batch 2026 | 18 | 961 | Hinglish |
-| 54 | Class 12th Vijay Early Access Batch 2025-26 | 12 | 683 | Hindi |
-| 55 | Class 10th Vijay Batch 2024-25 | 0 | Total Classes: 0 | Hindi |
-| 56 | Class 12th Vijay Batch 2024-25 | 0 | Total Classes: 0 | Hinglish |
-| 57 | Class 10th Vijay Batch 2025 Relaunched | 10 | 96 | Hindi |
-| 58 | Class 12th Vijay Batch 2025 Relaunched | 12 | 132 | Hinglish |
-| 59 | Class 12th Vijay Batch 2023-2024 ( English Medium ) | 12 | 522 | Hinglish |
-| 60 | Class 12th Math : Vijay Batch 2027 | 1 | 42 | Hinglish |
-| 61 | Class 12th Biology : Vijay Batch 2027 | 1 | 55 | Hinglish |
-| 62 | Class 12th Physics : Vijay Batch 2027 | 1 | 51 | Hinglish |
-| 63 | Cuet Arts Geography : Nirnay Practice Series Batch 2025 | 1 | 5 | Hinglish |
-| 64 | Cuet Arts Political Science : Nirnay Practice Series Batch 2025 | 1 | 5 | Hinglish |
-| 65 | Cuet Arts History : Nirnay Practice Series Batch 2025 | 1 | 5 | Hinglish |
-| 66 | Cuet Science & Arts General Knowledge & Current Affairs : Nirnay Practice Series Batch 2025 | 1 | 5 | Hinglish |
-| 67 | Cuet Science & Arts English : Nirnay Practice Series Batch 2025 | 1 | 5 | Hinglish |
-| 68 | Cuet Science & Arts Hindi : Nirnay Practice Series Batch 2025 | 1 | 5 | Hinglish |
-| 69 | Cuet Science Biology : Nirnay Practice Series Batch 2025 | 1 | 5 | Hinglish |
-| 70 | Cuet Science Mathematics : Nirnay Practice Series Batch 2025 | 1 | 5 | Hinglish |
-| 71 | Cuet Science Chemistry : Nirnay Practice Series Batch 2025 | 1 | 5 | Hinglish |
-| 72 | Cuet Science Physics : Nirnay Practice Series Batch 2025 | 1 | 5 | Hinglish |
-| 73 | Cuet Science Physics : Sambhav Science Batch 2025 | 0 | Total Classes: 0 | Hinglish |
-| 74 | Physics : Selection Batch 2025 | 1 | 16 | Hindi |
-| 75 | Physics : Selection Batch | 1 | 21 | Hindi |
-| 76 | Physics : Neet Target 2025 | 0 | Total Classes: 0 | Hindi |
-| 77 | Physics : Target 2025 | 0 | Total Classes: 0 | Hindi |
-| 78 | Physics : Neet Fighter Batch 2024 | 1 | 31 | Hindi |
-| 79 | Physics : Fighter Batch 2024 | 1 | 69 | Hindi |
-| 80 | Class 12th Physics Board Warriors 2022 - 2023 | 1 | 25 | Hinglish |
-| 81 | Class 12th Physics Masterclasses 2021-22 | 1 | 135 | Hinglish |
-| 82 | Class 11th Physics : Neev Batch 2026 | 1 | 16 | Hinglish |
-| 83 | Class 12th Physics : Super 100 Batch 2026 | 1 | 7 | Hinglish |
-| 84 | Class 12th Physics : Lakshya Batch 2026 | 1 | 13 | Hinglish |
-| 85 | Class 12th Physics : Sangharsh Batch 2026 | 1 | 21 | Hinglish |
-| 86 | Defence Nda Physics : Nda-1 Officer Batch 2026 | 1 | 7 | Hinglish |
-| 87 | Chemistry : Operation S-14 Batch 2025 | 0 | Total Classes: 0 | Hinglish |
-| 88 | Defence Nda Chemistry : Nda-2 Officer Batch 2025 | 1 | 2 | Hinglish |
-| 89 | Chemistry : Selection Batch 2025 | 1 | 25 | Hindi |
-| 90 | Chemistry : Selection Batch | 1 | 22 | Hindi |
-| 91 | Chemistry : Neet Target 2025 | 0 | Total Classes: 0 | Hindi |
-| 92 | Chemistry : Target 2025 | 0 | Total Classes: 0 | Hindi |
-| 93 | Chemistry : Neet Fighter Batch 2024 | 1 | 104 | Hindi |
-| 94 | Chemistry : Fighter Batch 2024 | 1 | 62 | Hindi |
-| 95 | Class 12th Chemistry : Board Warriors 2022 - 2023 | 1 | 48 | Hinglish |
-| 96 | Class 12th Chemistry Masterclasses 2021-22 | 1 | 113 | Hinglish |
-| 97 | Class 11th Chemistry - Hindi Medium | 1 | 1 | Hindi |
-| 98 | Class 12th Chemistry - Hindi Medium | 1 | 22 | Hindi |
-| 99 | Class 11th Chemistry : Neev Batch 2026 | 1 | 5 | Hinglish |
-| 100 | Class 12th Chemistry : Super 100 Batch 2026 | 1 | 6 | Hinglish |
-| 101 | Class 12th Chemistry : Lakshya Batch 2026 | 1 | 2 | Hinglish |
-| 102 | Class 12th Chemistry : Sangharsh Batch 2026 | 1 | 14 | Hinglish |
-| 103 | Defence Nda Chemistry : Nda-1 Officer Batch 2026 | 1 | 7 | Hinglish |
-| 104 | Class 12th Chemistry : Vijay Batch 2027 | 0 | Total Classes: 0 | Hinglish |
-| 105 | Class 12th Chemistry : Hunkaar Batch 2027 | 1 | 81 | Hinglish |
-| 106 | Class 12th Chemistry : Master Batch 2026 | 1 | 38 | Hinglish |
-| 107 | Biology : Selection Batch 2025 | 1 | 24 | Hindi |
-| 108 | Biology : Neet Target 2025 | 0 | Total Classes: 0 | Hindi |
-
-_Note: the portal lazy-loads more cards (“Loading more batches…”) beyond #108. Per-batch deep URLs are not rendered in card text; entry point is the portal URL above. Thumbnail images are hosted on VidyaKul CDNs (cloudfront/S3) as rendered in the source page._
-
-## 8. Indexed samples from portals that returned HTTP 500 at capture
-
-- **Vidyakul** (`others.streamfiles.eu.org/vidyakul/`): search-indexed course cards include e.g. a Class 11 course — 1,063 lectures, 7 teachers, 7 subjects, 138 chapters (Saddam Sir, Gyanendra Sir, Ashmit Sir +4); a Class 12 course — 1,510 lectures, 8 teachers, 7 subjects, 142 chapters; and many Class 12/Unknown cards ranging 17–1,209 lectures.
-- **Next Toppers** (`others.streamfiles.eu.org/nt/subjects.php?class=9`): “No Live Schedule Found” for today; Class 9 subjects shown include Math (Shobhit Nirwan), Social Science (Digraj Singh Rajput), Hindi (Lali Verma), Information Technology (Barkha Gupta).
-
-## 9. Totals captured
-
-| Portal | Batches/courses captured |
+| Item | Count |
 |---|---|
-| Main Pw (known deep links) | 5 |
-| CDS Journey | 16 |
-| IIT School | 12 |
-| Motion | 5 courses (Aarambh drilled to 4 subjects / 28 topics / 28 content URLs) |
-| Allen | 1 program |
-| VidyaKool | 108 cards (more lazy-load) |
-| **Total named batches** | **147** (+ portal directory of 12 portals) |
+| Streamfiles Pw batches with known IDs (§2) | 5 |
+| Verified PW batches from public front pages (§3) | 16 |
+| **Named PW batches in this PW-only catalog** | **21** |
+| Aggregator-claimed PW catalog size (not enumerated — paginated/token-gated) | 14,157 (AkkiStudyX) · 14,201 (NextStudy clone) · 12,000+ (PWX) |
+
+**To get the rest + real lecture streams:** generate your own free 24-hour key on `task-verify.php` (intended access path) or sign in on StudyRays/Pw portal, then sync per batch into this clone via ⚙ Settings → Sync / Import JSON. The legitimate source for the same batches is PW itself: https://pw.live — enroll there for official access to Arjuna/Lakshya/Prayas/Yakeen/Udaan batches.

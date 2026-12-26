@@ -2,7 +2,7 @@
 
 **🔴 Live site: https://pwarvibe.vercel.app** (Vercel project `pwarvibe`, production deployment `dpl_C7WxyKownnEvnVsSfidX8jQrXV5B`)
 
-**📚 Full network catalog:** [`BATCHES.md`](BATCHES.md) + [`batches-catalog.json`](batches-catalog.json) — every publicly listed batch, portal URL and public content/topic link captured from streamfiles.eu.org and its sister portals (Pw gate, CDS Journey, IIT School, Motion, Allen, VidyaKool, …): **147 named batches**. Note: the main Pw list and lecture stream URLs sit behind the site's 24-hour access key (`task-verify.php`), so gated streams were not extracted — load them via the site's ⚙ Settings → Sync (with your own key) or Import JSON.
+**📚 PW-only catalog:** [`BATCHES.md`](BATCHES.md) + [`batches-catalog.json`](batches-catalog.json) — other platforms removed; PW only. Streamfiles' Pw portal is the main `index.php` gate + **Pw (Beta) = https://studyrays.cc** (no `pw.*` subdomain on streamfiles). The “14,000+ batches” figure comes from PW aggregator portals (AkkiStudyX “14,157 Batches Online”, NextStudy clone 14,201, PWX 12,000+) rendering identical real PW batch IDs — 16 verified front-page PW batches with IDs/dates/prices are listed, plus a full public content sample (Arjuna JEE 2027: 12 subjects, 1,265 lectures). The full 14k enumeration and lecture streams sit behind the 24-hour key (`task-verify.php`) / aggregator token APIs, so gated streams were not extracted — load them via the site's ⚙ Settings → Sync (with your own key) or Import JSON. Official source for the same batches: https://pw.live
 
 A full clone of the **streamfiles.eu.org / StudyRays** batch-viewer site, rebuilt
 in this repository for the batch you linked:
