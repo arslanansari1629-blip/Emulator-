@@ -90,3 +90,5 @@ details.chapter summary::-webkit-details-marker{display:none}
 .toast{position:fixed;bottom:1.2rem;left:50%;transform:translateX(-50%);background:var(--card2);border:1px solid var(--acc);color:var(--txt);padding:.7rem 1.2rem;border-radius:999px;z-index:200;box-shadow:0 10px 30px #000a;font-weight:600;max-width:92vw;text-align:center}
 .kicker{color:var(--mut);font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;font-weight:800}
 @media(max-width:640px){.topnav a{display:none}.topnav a:first-child{display:inline}.thumb{display:none}}
+
+.filebtn{cursor:pointer;display:inline-flex;align-items:center}

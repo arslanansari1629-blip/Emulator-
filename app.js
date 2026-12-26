@@ -29,6 +29,47 @@ const findLecture=id=>flatLectures.find(f=>f.lecture.id===id);
 const subjCounts=s=>{const ch=s.chapters.length,lec=s.chapters.reduce((a,c)=>a+c.lectures.length,0),dn=s.chapters.reduce((a,c)=>a+c.lectures.filter(l=>done[l.id]).length,0);return{ch,lec,dn}};
 const totals=()=>{const lec=flatLectures.length,dn=flatLectures.filter(f=>done[f.lecture.id]).length;return{subjects:catalogue.length,chapters:catalogue.reduce((a,s)=>a+s.chapters.length,0),lec,dn,pct:lec?Math.round(dn/lec*100):0}};
 const withOverrides=()=>catalogue; // catalogue already merged with imported srcs when imported
+/* PW Batch Explorer seed — [id,name,medium,starts,ends,price,for] verified from public front pages (PW aggregators render identical PW batch IDs) + streamfiles Udaan set. Full 14k JSON loads on top of this via Explorer (paste/file/your API). */
+const PW_SEED=[
+['698ad3519549b300a5e1cc6a','Arjuna JEE 2027','Hinglish','2026-04-12','2028-06-30','₹2199','IIT-JEE Aspirants'],
+['6779345c20fa0756e4a7fd08','Lakshya JEE 2027','Hinglish','2026-03-25','2027-06-30','₹1499','JEE Aspirants'],
+['698ad35209494b495cfcc9c4','Prayas 2027','Hinglish','2026-04-21','2027-06-30','₹1499','IIT-JEE Aspirants'],
+['697cddabf050baa08837223e','PARISHRAM 2027 (Class 12th)','Hinglish','2026-04-22','2027-03-31','₹1199','Class 12th CBSE students'],
+['69897f0a4c12aeb013d4ea52','Yakeen 2027','Hinglish','2026-04-14','2027-06-30','₹3499','NEET Aspirants'],
+['6ad06016c385d2692cc98989','Caiib Fastrack + MCQ Batch Dec 2026 with Test Series','Hinglish','2027-10-27','2048-07-30','₹2799','CAIIB aspirants (Dec 2026)'],
+['68bfffbdde17e1c7edf6e34f','Super 1500 GATE 2028 Batch - (Hinglish) - Computer Science','Hinglish','2027-09-26','2028-03-30','₹1500','GATE Aspirants'],
+['68bfffbee313bed3a8b9ace2','Super 1500 GATE 2028 Batch - (Hinglish) - Civil','Hinglish','2027-09-26','2028-03-30','₹1500','GATE Aspirants'],
+['6b2bc6cacf4f3c13355961fb','PW Institute Of Innovation - School of Technology','Hinglish','2027-07-31','2030-07-31','₹500',''],
+['6aec60ded15c522d06b54294','Uday Maharashtra (Class 11th) 2028','Bilingual','2027-07-18','2028-05-31','₹3700','Class 11th Maharashtra Board'],
+['69958addd082c9bf77ed2c9a','Parishram 2028 Class 12th Commerce','','','','','Class 12th Commerce batch 2028'],
+['6aec6630c85bbe1d22845704','NEEV 2028 (Class 9th) Maharashtra','','','','','Class 9th Maharashtra Board'],
+['6ae08ddac5c318ccf9d4cff2','Pragati 2 PUC 2028','Kannada','','','','2nd PUC'],
+['6aca0b5618a51d79e757e94f','Select 360 - Mains Test Series 2027 (हिंदी)','','','','','Mains Test Series Select 360'],
+['6aca09d42199408df0c8a8d1','Select 360 - Mains Test Series 2027 (English)','','','','','Mains Test Series Select 360'],
+['infinite-practice','Infinite Practice','','','','','JEE & NEET Question Practice'],
+['6a2f8700e69e12c314e276b7','Udaan 2.0 UP Board 2027 (English Medium) Class 10th','English Medium','6 Jul 2026','1 Apr 2027','','Streamfiles Pw batch'],
+['udaan2-hindi','Udaan 2.0 UP Board 2027 (Hindi Medium) Class 10th','Hindi Medium','6 Jul 2026','1 Apr 2027','','Streamfiles Pw batch'],
+['udaan1-eng','Udaan UP Board 2027 (English Medium) Class 10th','English Medium','6 Apr 2026','1 Apr 2027','','Streamfiles Pw batch'],
+['udaan1-hin','Udaan UP Board 2027 (Hindi Medium) Class 10th','Hindi Medium','6 Apr 2026','1 Apr 2027','','Streamfiles Pw batch'],
+['yt-notes-10','YouTube Notes Class 10 UP Board','Bilingual','1 Aug 2026','1 Apr 2027','','Streamfiles Pw batch'],
+];
+const seedPw=()=>PW_SEED.map(t=>({id:String(t[0]),name:String(t[1]),medium:String(t[2]||''),starts:String(t[3]||''),ends:String(t[4]||''),price:String(t[5]||''),for:String(t[6]||''),source:'seed'}));
+let pwBatches=LS.get('sr_pw_batches_v1',null);
+if(!pwBatches||!pwBatches.length){pwBatches=seedPw();LS.set('sr_pw_batches_v1',pwBatches)}
+function savePwBatches(){try{LS.set('sr_pw_batches_v1',pwBatches)}catch(e){}}
+function findBatchArr(o,d){if(!o||d>4)return null;if(Array.isArray(o))return o;if(typeof o!=='object')return null;for(const k of ['batches','data','results','items','list','courses','records']){if(Array.isArray(o[k]))return o[k];const r=findBatchArr(o[k],d+1);if(r)return r}return null}
+function normBatchList(raw){
+  const arr=findBatchArr(raw,0);if(!arr)return null;
+  return arr.map(b=>{
+    if(Array.isArray(b))return{id:String(b[0]||''),name:String(b[1]||'Untitled'),medium:String(b[2]||''),starts:String(b[3]||''),ends:String(b[4]||''),price:String(b[5]||''),for:String(b[6]||''),source:'json'};
+    if(!b||typeof b!=='object')return null;
+    let price=(b.price!=null?b.price:(b.mrp!=null?b.mrp:(b.finalPrice!=null?b.finalPrice:(b.fee!=null?b.fee:''))));
+    if(price&&typeof price==='object')price=(price.amount||price.final||price.mrp||price.value||'');
+    return{id:String(b._id||b.id||b.batchId||b.slug||b.courseId||''),name:String(b.name||b.title||b.batchName||b.courseName||'Untitled'),medium:String(b.medium||b.language||b.lang||''),starts:String(b.startsAt||b.startDate||b.starts||b.start||''),ends:String(b.endsAt||b.endDate||b.ends||b.end||''),price:String(price==null?'':price),for:String(b.for||b.audience||b.subtitle||b.description||''),source:'json'};
+  }).filter(b=>b&&(b.id||b.name!=='Untitled'));
+}
+function mergePw(list,replace){const seen=new Set(),out=[];(replace?[]:pwBatches).concat(list||[]).forEach(b=>{const k=(b.id||'')+'|'+(b.name||'').toLowerCase();if(seen.has(k))return;seen.add(k);out.push(b)});pwBatches=out;savePwBatches()}
+let pwStop=false;
 
 /* ── normalise ANY catalogue shape (import JSON / original-site API) ── */
 function normalize(raw){
@@ -90,7 +131,7 @@ function viewHome(){
    <div class="progressbar" style="max-width:520px"><i style="width:${t.pct}%"></i></div></section>
   ${lastWatched&&findLecture(lastWatched)?(()=>{const f=findLecture(lastWatched);return `<div class="card" style="margin-top:1rem;cursor:pointer" data-act="watch" data-id="${f.lecture.id}"><span class="kicker">▶ Continue watching</span><h3 style="margin:.3rem 0">${esc(f.lecture.title)}</h3><div class="muted small">${esc(f.subject.name)} • ${esc(f.chapter.title)} • ${esc(f.lecture.duration||'')}</div></div>`})():''}
   <h2 class="section-title">📚 All Batches</h2><p class="muted">Select your batch below to begin exploring your personalized learning materials and resources.</p>
-  <div class="grid">${window.CLONE_BATCHES.map(x=>`<article class="card" data-act="batch" data-id="${esc(x.id)}"><div class="ic" style="background:${esc(x.color)}">🎓</div><span class="chip warn">${esc(x.tag)}</span><h3>${esc(x.short)}</h3><div class="muted small">${esc(x.class)} • ${esc(x.board)} • ${esc(x.medium)}<br>Validity: ${esc(x.validity)}</div><div style="margin-top:.6rem;font-weight:700">Start Learning →</div></article>`).join('')}</div>
+  <div class="grid">${window.CLONE_BATCHES.map(x=>`<article class="card" data-act="batch" data-id="${esc(x.id)}"><div class="ic" style="background:${esc(x.color)}">🎓</div><span class="chip warn">${esc(x.tag)}</span><h3>${esc(x.short)}</h3><div class="muted small">${esc(x.class)} • ${esc(x.board)} • ${esc(x.medium)}<br>Validity: ${esc(x.validity)}</div><div style="margin-top:.6rem;font-weight:700">Start Learning →</div></article>`).join('')+`<a class="card" href="#/pw-batches" style="display:block"><div class="ic" style="background:#dc2626">🧩</div><span class="chip warn">FULL JSON EXPLORER</span><h3>All PW Batches (${pwBatches.length.toLocaleString()} loaded)</h3><div class="muted small">Load the full PW batches JSON (14,000+ claimed by PW aggregators) here — paste, file upload, or your own API. Search, filter &amp; export.</div><div style="margin-top:.6rem;font-weight:700">Open PW Batch Explorer →</div></a>`}</div>
   <h2 class="section-title">📖 ${esc(b.short)} — Subjects</h2><div class="grid">${catalogue.map(subjectCard).join('')}</div>
   ${announcementsHTML()}`;
 }
@@ -174,6 +215,80 @@ function viewContinue(){
 }
 
 /* ── router (handles original `#batch/<id>?type=new&batchName=…` format) ── */
+function viewPwExplorer(){
+  const n=pwBatches.length;
+  return `<a class="back" href="#/">← Home</a>
+  <section class="hero"><span class="pill">PW BATCH EXPLORER • FULL JSON</span><h1>🧩 All PW Batches</h1>
+  <p style="opacity:.92;max-width:760px"><b>${n.toLocaleString()}</b> batches loaded on this device (seed: 21 verified PW batches). PW aggregator portals claim a <b>14,157–14,201</b> batch catalog — load its full JSON below (paste / file / your own paginated API endpoint) and this page will hold, search and export <b>all</b> of it. Data stays in your browser (<span class="mono">localStorage</span>); nothing is sent anywhere except an API URL you supply yourself.</p></section>
+  <div class="card" style="cursor:default;margin-top:1rem">
+    <h2 style="margin-top:.2rem">Load batches JSON</h2>
+    <textarea id="pwJsonText" rows="7" placeholder='Paste full batches JSON — e.g. {"batches":[{"_id":"698ad3519549b300a5e1cc6a","name":"Arjuna JEE 2027","medium":"Hinglish"}]} or a plain array [...]'></textarea>
+    <div class="row">
+      <label class="btn btn-ghost filebtn">📂 Choose JSON file<input id="pwJsonFile" type="file" accept=".json,application/json" hidden></label>
+      <button id="pwLoadTextBtn" class="btn btn-grad">Load pasted JSON</button>
+      <button id="pwSeedBtn" class="btn btn-ghost">↺ Reset to 21 verified seed</button>
+      <button id="pwExportBtn" class="btn btn-grad">⬇ Export full JSON</button>
+      <button id="pwClearBtn" class="btn btn-red">Clear all</button>
+    </div>
+    <p id="pwStatus" class="muted small">Accepted shapes: array, or {batches|data|results|items:[…]} (nested ok). Fields mapped: _id/id/batchId/slug · name/title · medium/language · startsAt/startDate · endsAt/endDate · price/mrp/finalPrice.</p>
+    <details style="margin-top:.8rem"><summary style="cursor:pointer;font-weight:700">Load from your own API endpoint (paginated fetch)</summary>
+      <label>API URL — use {page} placeholder, e.g. https://your-api.example/batches?page={page}&amp;limit=100<input id="pwApiUrl" type="url" placeholder="https://…/batches?page={page}&limit=100"></label>
+      <label>Your token / key (optional — sent as Bearer + X-Access-Key to that URL only)<input id="pwApiToken" type="text" placeholder="paste your own token"></label>
+      <div class="row"><label style="flex:1">Max pages<input id="pwApiPages" type="number" value="150" min="1" max="2000"></label>
+      <button id="pwApiBtn" class="btn btn-grad">⇩ Fetch all pages</button><button id="pwApiStop" class="btn btn-ghost">Stop</button></div>
+      <p class="muted small">Fetches page by page in your browser, merging results as it goes. Stops on an empty/short page, HTTP error, or Stop. Progress is kept even if stopped.</p>
+    </details>
+  </div>
+  <div class="toolbar"><input id="pwSearch" type="search" placeholder="🔍 Filter by batch name or ID… (table renders first 500 matches)" style="flex:1;min-width:220px;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--txt)"><span id="pwCount" class="muted small"></span></div>
+  <div id="pwTableWrap"></div>`;
+}
+function renderPwTable(){
+  const q=($('#pwSearch')&&$('#pwSearch').value||'').toLowerCase();
+  const rows=pwBatches.filter(b=>!q||(b.name+' '+b.id+' '+(b.medium||'')+' '+(b.for||'')).toLowerCase().includes(q));
+  const show=rows.slice(0,500);
+  const c=$('#pwCount');if(c)c.textContent=rows.length.toLocaleString()+' matching · showing '+show.length.toLocaleString();
+  const w=$('#pwTableWrap');if(!w)return;
+  w.innerHTML=rows.length?`<table class="lec"><tr><th>#</th><th>Batch</th><th>ID</th><th>Medium</th><th>Dates</th><th>Price</th></tr>${show.map((b,i)=>`<tr><td>${i+1}</td><td><b>${esc(b.name)}</b>${b.for?`<br><small class="muted">${esc(b.for)}</small>`:''}</td><td class="mono small">${esc(b.id)}</td><td>${esc(b.medium||'')}</td><td class="small">${esc(b.starts||'')} → ${esc(b.ends||'')}</td><td>${esc(b.price||'')}</td></tr>`).join('')}</table>`:'<div class="empty">No batches match. Load JSON above.</div>';
+}
+function initPwExplorer(){
+  renderPwTable();
+  const st=t=>{const e=$('#pwStatus');if(e)e.textContent=t};
+  const done=(msg)=>{render();const e=$('#pwStatus');if(e)e.textContent=msg};
+  $('#pwSearch').addEventListener('input',renderPwTable);
+  const loadRaw=(txt,replace)=>{
+    let j;try{j=JSON.parse(txt)}catch(e){st('✖ Invalid JSON: '+e.message);return}
+    const list=normBatchList(j);
+    if(!list||!list.length){st('✖ No batch array found in that JSON (looked for batches/data/results/items/list/courses, nested ok).');return}
+    mergePw(list,replace);savePwBatches();
+    done('✔ Loaded '+list.length.toLocaleString()+' batches → '+pwBatches.length.toLocaleString()+' total on this device.');
+  };
+  $('#pwLoadTextBtn').onclick=()=>loadRaw($('#pwJsonText').value,false);
+  $('#pwJsonFile').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>loadRaw(t,false))});
+  $('#pwSeedBtn').onclick=()=>{pwBatches=seedPw();savePwBatches();done('↺ Reset to the 21 verified seed batches.')};
+  $('#pwClearBtn').onclick=()=>{pwBatches=[];savePwBatches();done('Cleared. Load JSON above to repopulate (14,000+ batches fit on this device).')};
+  $('#pwExportBtn').onclick=()=>{const blob=new Blob([JSON.stringify({exportedAt:new Date().toISOString(),total:pwBatches.length,batches:pwBatches},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pw-batches-full.json';a.click();toast('Exported '+pwBatches.length.toLocaleString()+' batches as JSON ⬇')};
+  $('#pwApiBtn').onclick=async()=>{
+    const tpl=$('#pwApiUrl').value.trim(),token=$('#pwApiToken').value.trim();
+    let maxPages=parseInt($('#pwApiPages').value||'150',10);if(!(maxPages>0))maxPages=150;maxPages=Math.min(maxPages,2000);
+    if(!tpl){st('⚠ Enter your API URL first (with {page} placeholder).');return}
+    pwStop=false;const btn=$('#pwApiBtn');btn.disabled=true;let fetched=0;
+    for(let p=1;p<=maxPages&&!pwStop;p++){
+      const url=tpl.includes('{page}')?tpl.split('{page}').join(p):tpl+(tpl.includes('?')?'&':'?')+'page='+p+'&limit=100';
+      st('⇩ Fetching page '+p+' / '+maxPages+' … ('+fetched.toLocaleString()+' fetched, '+pwBatches.length.toLocaleString()+' stored)');
+      try{
+        const r=await fetch(url,{headers:token?{Authorization:'Bearer '+token,'X-Access-Key':token}:{}});
+        if(!r.ok){st('✖ HTTP '+r.status+' on page '+p+' — stopped. Stored batches kept ('+pwBatches.length.toLocaleString()+').');break}
+        const j=await r.json();const list=normBatchList(j);
+        if(!list||!list.length){st('✔ Done — page '+p+' returned no batches. Total stored: '+pwBatches.length.toLocaleString());break}
+        mergePw(list,false);fetched+=list.length;renderPwTable();
+        if(list.length<100){st('✔ Finished at page '+p+' (short last page). Total stored: '+pwBatches.length.toLocaleString());break}
+      }catch(e){st('✖ Fetch error on page '+p+': '+e.message+' — stored batches kept ('+pwBatches.length.toLocaleString()+').');break}
+    }
+    if(pwStop)st('⏹ Stopped by you. Stored: '+pwBatches.length.toLocaleString()+' batches.');
+    savePwBatches();btn.disabled=false;
+  };
+  $('#pwApiStop').onclick=()=>{pwStop=true};
+}
 function render(){
   checkGate();
   const raw=(location.hash||'#/').slice(1);               // strip '#'
@@ -182,9 +297,11 @@ function render(){
   if(parts[0]==='batch'&&parts[1]){currentBatchId=parts[1];LS.set('sr_batch_v1',currentBatchId);html=viewBatch(parts[1])}
   else if(parts[0]==='subject'&&parts[1])html=viewSubject(parts[1]);
   else if(parts[0]==='watch'&&parts[1]){html=viewWatch(parts[1]);lastWatched=parts[1];LS.set('sr_last_v1',parts[1]);const f=findLecture(parts[1]);if(f&&f.lecture.type==='video')watchTab='video'}
+  else if(parts[0]==='pw-batches')html=viewPwExplorer();
   else if(parts[0]==='continue')html=viewContinue();
   else html=viewHome();
   $('#app').innerHTML=html;window.scrollTo({top:0});
+  if(parts[0]==='pw-batches')initPwExplorer();
   // init HLS
   $$('video[data-hls]').forEach(v=>{const url=v.dataset.hls;if(window.Hls&&Hls.isSupported()){v.removeAttribute('src');const h=new Hls();h.loadSource(url);h.attachMedia(v);v.play().catch(()=>{})}else if(v.canPlayType('application/vnd.apple.mpegurl')){v.src=url}});
 }
